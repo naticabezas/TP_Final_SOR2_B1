@@ -1,0 +1,45 @@
+=== Habilitación e identificación de TCP BBR ===
+2026-11-27T00:11:03+00:00
+
+=== Carga del módulo BBR ===
+
+=== Verificación del módulo cargado ===
+tcp_bbr                20480  0
+
+=== Algoritmos disponibles ===
+net.ipv4.tcp_available_congestion_control = reno cubic bbr
+
+=== Algoritmo predeterminado ===
+net.ipv4.tcp_congestion_control = cubic
+
+=== Algoritmos permitidos ===
+net.ipv4.tcp_allowed_congestion_control = reno cubic bbr
+
+=== Versión exacta del kernel ===
+Linux tcp-lab 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Ubuntu 6.8.0-151.151-generic 6.8.12
+
+=== Identificación del módulo BBR ===
+/lib/modules/6.8.0-151-generic/kernel/net/ipv4/tcp_bbr.ko.zst
+B6037904B7B3F06B22106B8
+Y
+6.8.0-151-generic SMP preempt mod_unload modversions 
+
+=== Paquete propietario del módulo ===
+linux-modules-6.8.0-151-generic: /lib/modules/6.8.0-151-generic/kernel/net/ipv4/tcp_bbr.ko.zst
+
+=== Información de los paquetes del kernel ===
+linux-image-6.8.0-151-generic	6.8.0-151.151	linux-signed	6.8.0-151.151
+linux-modules-6.8.0-151-generic	6.8.0-151.151	linux	6.8.0-151.151
+
+=== Configuración TCP de sender_a ===
+net.ipv4.tcp_available_congestion_control = reno cubic bbr
+net.ipv4.tcp_congestion_control = cubic
+net.ipv4.tcp_allowed_congestion_control = reno cubic bbr
+
+=== Configuración TCP de sender_b ===
+net.ipv4.tcp_available_congestion_control = reno cubic bbr
+net.ipv4.tcp_congestion_control = cubic
+net.ipv4.tcp_allowed_congestion_control = reno cubic bbr
+
+=== Verificación finalizada ===

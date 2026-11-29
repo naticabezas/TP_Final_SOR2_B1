@@ -1,0 +1,14 @@
+2026-11-27T14:03:12+00:00
+=== Cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 2063208151 bytes 1364565 pkt (dropped 6180, overlimits 990009 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 50ms
+ Sent 2063208151 bytes 1364565 pkt (dropped 6180, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+=== Cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 50ms
+ Sent 39669809 bytes 592631 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

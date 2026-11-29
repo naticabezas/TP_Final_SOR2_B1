@@ -1,0 +1,135 @@
+=== Validación integral del escenario E2 ===
+2026-11-26T22:40:14+00:00
+
+=== Configuración de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 147646273 bytes 102548 pkt (dropped 40465, overlimits 42520 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms loss 1%
+ Sent 147646273 bytes 102548 pkt (dropped 40465, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Configuración de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 13108 bytes 142 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== RTT y pérdida - Sender A ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+200 packets transmitted, 195 received, 2.5% packet loss, time 20094ms
+rtt min/avg/max/mdev = 50.230/50.732/53.195/0.378 ms
+
+=== RTT y pérdida - Sender B ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+200 packets transmitted, 198 received, 1% packet loss, time 20063ms
+rtt min/avg/max/mdev = 50.129/50.546/53.461/0.371 ms
+
+=== Estadísticas previas a UDP ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 147684955 bytes 102945 pkt (dropped 40472, overlimits 42520 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms loss 1%
+ Sent 147684955 bytes 102945 pkt (dropped 40472, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 51790 bytes 539 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Calibración UDP 10 Mbps ===
+Connecting to host 10.0.3.2, port 5201
+[  5] local 10.0.1.2 port 46998 connected to 10.0.3.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.01   sec  1.18 MBytes  9.85 Mbits/sec  886  
+[  5]   1.01-2.00   sec  1.20 MBytes  10.1 Mbits/sec  900  
+[  5]   2.00-3.00   sec  1.19 MBytes  9.97 Mbits/sec  890  
+[  5]   3.00-4.01   sec  1.19 MBytes  9.87 Mbits/sec  893  
+[  5]   4.01-5.01   sec  1.19 MBytes  10.0 Mbits/sec  894  
+[  5]   5.01-6.00   sec  1.19 MBytes  10.2 Mbits/sec  894  
+[  5]   6.00-7.01   sec  1.18 MBytes  9.85 Mbits/sec  885  
+[  5]   7.01-8.00   sec  1.20 MBytes  10.2 Mbits/sec  901  
+[  5]   8.00-9.00   sec  1.19 MBytes  9.98 Mbits/sec  891  
+[  5]   9.00-10.01  sec  1.19 MBytes  9.87 Mbits/sec  890  
+[  5]  10.01-11.02  sec  1.20 MBytes  9.99 Mbits/sec  897  
+[  5]  11.02-12.00  sec  1.18 MBytes  10.0 Mbits/sec  882  
+[  5]  12.00-13.01  sec  1.20 MBytes  9.99 Mbits/sec  900  
+[  5]  13.01-14.01  sec  1.19 MBytes  10.0 Mbits/sec  893  
+[  5]  14.01-15.00  sec  1.19 MBytes  10.1 Mbits/sec  895  
+[  5]  15.00-16.01  sec  1.19 MBytes  9.87 Mbits/sec  890  
+[  5]  16.01-17.01  sec  1.19 MBytes  10.0 Mbits/sec  893  
+[  5]  17.01-18.00  sec  1.20 MBytes  10.1 Mbits/sec  897  
+[  5]  18.00-19.00  sec  1.19 MBytes  10.0 Mbits/sec  893  
+[  5]  19.00-20.00  sec  1.19 MBytes  10.0 Mbits/sec  893  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.00  sec  23.8 MBytes  10.0 Mbits/sec  0.000 ms  0/17857 (0%)  sender
+[  5]   0.00-20.05  sec  23.6 MBytes  9.87 Mbits/sec  0.213 ms  191/17857 (1.1%)  receiver
+
+iperf Done.
+
+=== Estadísticas posteriores a 10 Mbps ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 173160997 bytes 120629 pkt (dropped 40663, overlimits 42633 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms loss 1%
+ Sent 173160997 bytes 120629 pkt (dropped 40663, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 53040 bytes 553 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Calibración UDP 30 Mbps ===
+Connecting to host 10.0.3.2, port 5201
+[  5] local 10.0.1.2 port 37041 connected to 10.0.3.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.00   sec  3.57 MBytes  29.9 Mbits/sec  2676  
+[  5]   1.00-2.01   sec  3.55 MBytes  29.6 Mbits/sec  2658  
+[  5]   2.01-3.00   sec  3.61 MBytes  30.4 Mbits/sec  2700  
+[  5]   3.00-4.00   sec  3.58 MBytes  29.9 Mbits/sec  2678  
+[  5]   4.00-5.00   sec  3.52 MBytes  29.6 Mbits/sec  2639  
+[  5]   5.00-6.01   sec  3.62 MBytes  30.0 Mbits/sec  2712  
+[  5]   6.01-7.01   sec  3.58 MBytes  30.0 Mbits/sec  2680  
+[  5]   7.01-8.01   sec  3.58 MBytes  30.0 Mbits/sec  2684  
+[  5]   8.01-9.00   sec  3.58 MBytes  30.4 Mbits/sec  2679  
+[  5]   9.00-10.00  sec  3.58 MBytes  29.9 Mbits/sec  2678  
+[  5]  10.00-11.01  sec  3.57 MBytes  29.6 Mbits/sec  2673  
+[  5]  11.01-12.00  sec  3.54 MBytes  30.0 Mbits/sec  2649  
+[  5]  12.00-13.00  sec  3.62 MBytes  30.5 Mbits/sec  2714  
+[  5]  13.00-14.00  sec  3.58 MBytes  30.0 Mbits/sec  2679  
+[  5]  14.00-15.00  sec  3.53 MBytes  29.5 Mbits/sec  2647  
+[  5]  15.00-16.01  sec  3.61 MBytes  30.0 Mbits/sec  2704  
+[  5]  16.01-17.00  sec  3.58 MBytes  30.3 Mbits/sec  2681  
+[  5]  17.00-18.00  sec  3.58 MBytes  30.0 Mbits/sec  2682  
+[  5]  18.00-19.00  sec  3.58 MBytes  30.1 Mbits/sec  2678  
+[  5]  19.00-20.00  sec  3.58 MBytes  30.0 Mbits/sec  2679  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.00  sec  71.5 MBytes  30.0 Mbits/sec  0.000 ms  0/53570 (0%)  sender
+[  5]   0.00-20.15  sec  43.0 MBytes  17.9 Mbits/sec  0.811 ms  21395/53569 (40%)  receiver
+
+iperf Done.
+
+=== Estadísticas finales ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 219557508 bytes 152820 pkt (dropped 62061, overlimits 53041 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms loss 1%
+ Sent 219557508 bytes 152820 pkt (dropped 62061, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+class htb 1:10 root leaf 10: prio 0 rate 20Mbit ceil 20Mbit burst 32Kb cburst 32Kb 
+ Sent 219557508 bytes 152820 pkt (dropped 62061, overlimits 53041 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 152820 borrowed: 0 giants: 0
+ tokens: 204387 ctokens: 204387
+
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 54352 bytes 568 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Validación de E2 finalizada ===

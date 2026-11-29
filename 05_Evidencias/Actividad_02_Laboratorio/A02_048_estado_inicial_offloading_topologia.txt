@@ -1,0 +1,32 @@
+=== Estado inicial de offloading de la topología ===
+2026-11-26T17:51:30+00:00
+
+=== sender_a / a-eth0 ===
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off
+
+=== sender_b / b-eth0 ===
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off
+
+=== router / r-eth0 ===
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off
+
+=== router / r-eth1 ===
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off
+
+=== router / r-eth2 ===
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off
+
+=== receiver / rx-eth0 ===
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off

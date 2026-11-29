@@ -1,0 +1,32 @@
+=== Configuración del escenario E2 ===
+[1/4] Verificando infraestructura...
+[2/4] Configurando retardo y pérdida de ida...
+[3/4] Configurando retardo de vuelta...
+[4/4] Verificando configuración final...
+
+=== Parámetros del escenario ===
+Escenario: E2
+RTT objetivo: 50ms
+Retardo de ida: 25ms
+Retardo de vuelta: 25ms
+Pérdida artificial de ida: 1%
+Pérdida artificial de vuelta: 0%
+Tráfico competidor requerido: No
+
+=== Disciplina de cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 682065318 bytes 451440 pkt (dropped 1501, overlimits 284738 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms loss 1%
+ Sent 682065318 bytes 451440 pkt (dropped 1501, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Disciplina de cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 12239983 bytes 183282 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Escenario E2 configurado correctamente ===

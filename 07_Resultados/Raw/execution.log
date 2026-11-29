@@ -1,0 +1,375 @@
+[2026-11-27T13:29:51+00:00] === Inicio de sesión experimental ===
+[2026-11-27T13:29:51+00:00] Modo: full
+[2026-11-27T13:29:51+00:00] Kernel: 6.8.0-151-generic
+[2026-11-27T13:29:51+00:00] Ejecuciones previstas: 120
+[2026-11-27T13:29:51+00:00] Directorio: /home/labuser/tcp-lab/results/raw
+[2026-11-27T13:29:51+00:00] Verificando infraestructura experimental...
+[2026-11-27T13:29:51+00:00] Infraestructura verificada correctamente.
+[2026-11-27T13:29:51+00:00] Manifiesto generado: 120 ejecuciones.
+[2026-11-27T13:29:51+00:00] Iniciando servidores iperf3...
+[2026-11-27T13:29:52+00:00] Servidores iniciados correctamente.
+[2026-11-27T13:29:52+00:00] [1/120] E2 - bbr - rep_05
+Goodput: 0.384 Mbps | Retransmisiones: 8
+[2026-11-27T13:30:28+00:00] Ejecución completada y validada.
+[2026-11-27T13:30:34+00:00] [2/120] E0 - bbr - rep_04
+Goodput: 0.349 Mbps | Retransmisiones: 0
+[2026-11-27T13:31:10+00:00] Ejecución completada y validada.
+[2026-11-27T13:31:15+00:00] [3/120] E3 - bbr - rep_09
+Goodput: 1.006 Mbps | Retransmisiones: 0
+[2026-11-27T13:31:52+00:00] Ejecución completada y validada.
+[2026-11-27T13:31:57+00:00] [4/120] E2 - reno - rep_06
+Goodput: 1.812 Mbps | Retransmisiones: 50
+[2026-11-27T13:32:33+00:00] Ejecución completada y validada.
+[2026-11-27T13:32:38+00:00] [5/120] E2 - reno - rep_01
+Goodput: 1.563 Mbps | Retransmisiones: 43
+[2026-11-27T13:33:15+00:00] Ejecución completada y validada.
+[2026-11-27T13:33:20+00:00] [6/120] E3 - reno - rep_01
+Goodput: 7.592 Mbps | Retransmisiones: 11
+[2026-11-27T13:33:57+00:00] Ejecución completada y validada.
+[2026-11-27T13:34:02+00:00] [7/120] E1 - bbr - rep_03
+Goodput: 0.347 Mbps | Retransmisiones: 0
+[2026-11-27T13:34:38+00:00] Ejecución completada y validada.
+[2026-11-27T13:34:43+00:00] [8/120] E2 - cubic - rep_08
+Goodput: 1.569 Mbps | Retransmisiones: 43
+[2026-11-27T13:35:21+00:00] Ejecución completada y validada.
+[2026-11-27T13:35:26+00:00] [9/120] E0 - cubic - rep_08
+Goodput: 15.600 Mbps | Retransmisiones: 21
+[2026-11-27T13:36:03+00:00] Ejecución completada y validada.
+[2026-11-27T13:36:08+00:00] [10/120] E1 - cubic - rep_04
+Goodput: 12.028 Mbps | Retransmisiones: 101
+[2026-11-27T13:36:44+00:00] Ejecución completada y validada.
+[2026-11-27T13:36:49+00:00] [11/120] E1 - cubic - rep_08
+Goodput: 13.055 Mbps | Retransmisiones: 113
+[2026-11-27T13:37:27+00:00] Ejecución completada y validada.
+[2026-11-27T13:37:32+00:00] [12/120] E0 - bbr - rep_01
+Goodput: 3.201 Mbps | Retransmisiones: 0
+[2026-11-27T13:38:08+00:00] Ejecución completada y validada.
+[2026-11-27T13:38:13+00:00] [13/120] E0 - bbr - rep_10
+Goodput: 2.847 Mbps | Retransmisiones: 0
+[2026-11-27T13:38:50+00:00] Ejecución completada y validada.
+[2026-11-27T13:38:55+00:00] [14/120] E3 - bbr - rep_06
+Goodput: 1.689 Mbps | Retransmisiones: 5
+[2026-11-27T13:39:32+00:00] Ejecución completada y validada.
+[2026-11-27T13:39:37+00:00] [15/120] E2 - cubic - rep_03
+Goodput: 1.221 Mbps | Retransmisiones: 36
+[2026-11-27T13:40:13+00:00] Ejecución completada y validada.
+[2026-11-27T13:40:18+00:00] [16/120] E0 - reno - rep_01
+Goodput: 13.768 Mbps | Retransmisiones: 4
+[2026-11-27T13:40:54+00:00] Ejecución completada y validada.
+[2026-11-27T13:40:59+00:00] [17/120] E1 - bbr - rep_04
+Goodput: 3.992 Mbps | Retransmisiones: 71
+[2026-11-27T13:41:35+00:00] Ejecución completada y validada.
+[2026-11-27T13:41:40+00:00] [18/120] E2 - cubic - rep_07
+Goodput: 1.675 Mbps | Retransmisiones: 33
+[2026-11-27T13:42:17+00:00] Ejecución completada y validada.
+[2026-11-27T13:42:22+00:00] [19/120] E3 - cubic - rep_06
+Goodput: 6.642 Mbps | Retransmisiones: 42
+[2026-11-27T13:42:58+00:00] Ejecución completada y validada.
+[2026-11-27T13:43:03+00:00] [20/120] E2 - cubic - rep_10
+Goodput: 1.744 Mbps | Retransmisiones: 42
+[2026-11-27T13:43:40+00:00] Ejecución completada y validada.
+[2026-11-27T13:43:45+00:00] [21/120] E2 - reno - rep_10
+Goodput: 1.395 Mbps | Retransmisiones: 36
+[2026-11-27T13:44:21+00:00] Ejecución completada y validada.
+[2026-11-27T13:44:26+00:00] [22/120] E3 - bbr - rep_10
+Goodput: 3.172 Mbps | Retransmisiones: 6
+[2026-11-27T13:45:03+00:00] Ejecución completada y validada.
+[2026-11-27T13:45:08+00:00] [23/120] E0 - reno - rep_10
+Goodput: 14.592 Mbps | Retransmisiones: 4
+[2026-11-27T13:45:44+00:00] Ejecución completada y validada.
+[2026-11-27T13:45:49+00:00] [24/120] E0 - cubic - rep_05
+Goodput: 11.491 Mbps | Retransmisiones: 13
+[2026-11-27T13:46:26+00:00] Ejecución completada y validada.
+[2026-11-27T13:46:31+00:00] [25/120] E3 - bbr - rep_02
+Goodput: 1.563 Mbps | Retransmisiones: 11
+[2026-11-27T13:47:08+00:00] Ejecución completada y validada.
+[2026-11-27T13:47:13+00:00] [26/120] E0 - cubic - rep_03
+Goodput: 15.254 Mbps | Retransmisiones: 13
+[2026-11-27T13:47:50+00:00] Ejecución completada y validada.
+[2026-11-27T13:47:55+00:00] [27/120] E3 - reno - rep_06
+Goodput: 5.293 Mbps | Retransmisiones: 18
+[2026-11-27T13:48:32+00:00] Ejecución completada y validada.
+[2026-11-27T13:48:37+00:00] [28/120] E1 - reno - rep_10
+Goodput: 12.899 Mbps | Retransmisiones: 76
+[2026-11-27T13:49:14+00:00] Ejecución completada y validada.
+[2026-11-27T13:49:19+00:00] [29/120] E2 - reno - rep_07
+Goodput: 1.600 Mbps | Retransmisiones: 32
+[2026-11-27T13:49:56+00:00] Ejecución completada y validada.
+[2026-11-27T13:50:01+00:00] [30/120] E0 - bbr - rep_05
+Goodput: 0.243 Mbps | Retransmisiones: 0
+[2026-11-27T13:50:37+00:00] Ejecución completada y validada.
+[2026-11-27T13:50:42+00:00] [31/120] E3 - bbr - rep_05
+Goodput: 3.722 Mbps | Retransmisiones: 35
+[2026-11-27T13:51:19+00:00] Ejecución completada y validada.
+[2026-11-27T13:51:24+00:00] [32/120] E1 - bbr - rep_10
+Goodput: 0.244 Mbps | Retransmisiones: 0
+[2026-11-27T13:52:00+00:00] Ejecución completada y validada.
+[2026-11-27T13:52:05+00:00] [33/120] E3 - cubic - rep_09
+Goodput: 6.100 Mbps | Retransmisiones: 20
+[2026-11-27T13:52:42+00:00] Ejecución completada y validada.
+[2026-11-27T13:52:47+00:00] [34/120] E1 - reno - rep_05
+Goodput: 10.500 Mbps | Retransmisiones: 2
+[2026-11-27T13:53:25+00:00] Ejecución completada y validada.
+[2026-11-27T13:53:30+00:00] [35/120] E3 - reno - rep_04
+Goodput: 8.099 Mbps | Retransmisiones: 7
+[2026-11-27T13:54:07+00:00] Ejecución completada y validada.
+[2026-11-27T13:54:12+00:00] [36/120] E3 - cubic - rep_07
+Goodput: 5.940 Mbps | Retransmisiones: 42
+[2026-11-27T13:54:48+00:00] Ejecución completada y validada.
+[2026-11-27T13:54:54+00:00] [37/120] E0 - reno - rep_04
+Goodput: 16.405 Mbps | Retransmisiones: 4
+[2026-11-27T13:55:30+00:00] Ejecución completada y validada.
+[2026-11-27T13:55:35+00:00] [38/120] E2 - cubic - rep_02
+Goodput: 1.534 Mbps | Retransmisiones: 52
+[2026-11-27T13:56:13+00:00] Ejecución completada y validada.
+[2026-11-27T13:56:18+00:00] [39/120] E1 - reno - rep_02
+Goodput: 12.473 Mbps | Retransmisiones: 1
+[2026-11-27T13:56:56+00:00] Ejecución completada y validada.
+[2026-11-27T13:57:01+00:00] [40/120] E1 - bbr - rep_02
+Goodput: 0.209 Mbps | Retransmisiones: 0
+[2026-11-27T13:57:39+00:00] Ejecución completada y validada.
+[2026-11-27T13:57:44+00:00] [41/120] E0 - bbr - rep_03
+Goodput: 0.348 Mbps | Retransmisiones: 0
+[2026-11-27T13:58:20+00:00] Ejecución completada y validada.
+[2026-11-27T13:58:25+00:00] [42/120] E3 - reno - rep_07
+Goodput: 8.709 Mbps | Retransmisiones: 13
+[2026-11-27T13:59:02+00:00] Ejecución completada y validada.
+[2026-11-27T13:59:07+00:00] [43/120] E1 - bbr - rep_09
+Goodput: 0.243 Mbps | Retransmisiones: 0
+[2026-11-27T13:59:43+00:00] Ejecución completada y validada.
+[2026-11-27T13:59:48+00:00] [44/120] E1 - reno - rep_08
+Goodput: 13.669 Mbps | Retransmisiones: 2
+[2026-11-27T14:00:25+00:00] Ejecución completada y validada.
+[2026-11-27T14:00:30+00:00] [45/120] E0 - reno - rep_09
+Goodput: 16.918 Mbps | Retransmisiones: 4
+[2026-11-27T14:01:07+00:00] Ejecución completada y validada.
+[2026-11-27T14:01:12+00:00] [46/120] E2 - bbr - rep_03
+Goodput: 0.241 Mbps | Retransmisiones: 6
+[2026-11-27T14:01:48+00:00] Ejecución completada y validada.
+[2026-11-27T14:01:53+00:00] [47/120] E1 - cubic - rep_09
+Goodput: 8.674 Mbps | Retransmisiones: 47
+[2026-11-27T14:02:30+00:00] Ejecución completada y validada.
+[2026-11-27T14:02:35+00:00] [48/120] E1 - cubic - rep_10
+Goodput: 15.186 Mbps | Retransmisiones: 49
+[2026-11-27T14:03:12+00:00] Ejecución completada y validada.
+[2026-11-27T14:03:17+00:00] [49/120] E1 - bbr - rep_08
+Goodput: 0.174 Mbps | Retransmisiones: 0
+[2026-11-27T14:03:54+00:00] Ejecución completada y validada.
+[2026-11-27T14:03:59+00:00] [50/120] E1 - cubic - rep_03
+Goodput: 10.759 Mbps | Retransmisiones: 42
+[2026-11-27T14:04:37+00:00] Ejecución completada y validada.
+[2026-11-27T14:04:42+00:00] [51/120] E0 - reno - rep_05
+Goodput: 12.557 Mbps | Retransmisiones: 4
+[2026-11-27T14:05:18+00:00] Ejecución completada y validada.
+[2026-11-27T14:05:23+00:00] [52/120] E3 - reno - rep_03
+Goodput: 5.427 Mbps | Retransmisiones: 31
+[2026-11-27T14:06:00+00:00] Ejecución completada y validada.
+[2026-11-27T14:06:05+00:00] [53/120] E0 - cubic - rep_09
+Goodput: 14.064 Mbps | Retransmisiones: 40
+[2026-11-27T14:06:41+00:00] Ejecución completada y validada.
+[2026-11-27T14:06:46+00:00] [54/120] E3 - bbr - rep_08
+Goodput: 1.485 Mbps | Retransmisiones: 8
+[2026-11-27T14:07:23+00:00] Ejecución completada y validada.
+[2026-11-27T14:07:28+00:00] [55/120] E2 - cubic - rep_05
+Goodput: 1.186 Mbps | Retransmisiones: 34
+[2026-11-27T14:08:05+00:00] Ejecución completada y validada.
+[2026-11-27T14:08:10+00:00] [56/120] E3 - cubic - rep_02
+Goodput: 6.853 Mbps | Retransmisiones: 30
+[2026-11-27T14:08:47+00:00] Ejecución completada y validada.
+[2026-11-27T14:08:52+00:00] [57/120] E3 - cubic - rep_03
+Goodput: 7.463 Mbps | Retransmisiones: 23
+[2026-11-27T14:09:28+00:00] Ejecución completada y validada.
+[2026-11-27T14:09:33+00:00] [58/120] E0 - cubic - rep_04
+Goodput: 15.790 Mbps | Retransmisiones: 14
+[2026-11-27T14:10:10+00:00] Ejecución completada y validada.
+[2026-11-27T14:10:15+00:00] [59/120] E1 - reno - rep_04
+Goodput: 16.876 Mbps | Retransmisiones: 30
+[2026-11-27T14:10:52+00:00] Ejecución completada y validada.
+[2026-11-27T14:10:57+00:00] [60/120] E3 - reno - rep_05
+Goodput: 6.146 Mbps | Retransmisiones: 12
+[2026-11-27T14:11:33+00:00] Ejecución completada y validada.
+[2026-11-27T14:11:38+00:00] [61/120] E1 - reno - rep_01
+Goodput: 15.883 Mbps | Retransmisiones: 36
+[2026-11-27T14:12:15+00:00] Ejecución completada y validada.
+[2026-11-27T14:12:20+00:00] [62/120] E2 - reno - rep_09
+Goodput: 1.255 Mbps | Retransmisiones: 34
+[2026-11-27T14:12:56+00:00] Ejecución completada y validada.
+[2026-11-27T14:13:01+00:00] [63/120] E3 - cubic - rep_08
+Goodput: 8.268 Mbps | Retransmisiones: 13
+[2026-11-27T14:13:38+00:00] Ejecución completada y validada.
+[2026-11-27T14:13:43+00:00] [64/120] E2 - reno - rep_02
+Goodput: 1.391 Mbps | Retransmisiones: 40
+[2026-11-27T14:14:19+00:00] Ejecución completada y validada.
+[2026-11-27T14:14:24+00:00] [65/120] E1 - cubic - rep_06
+Goodput: 12.987 Mbps | Retransmisiones: 69
+[2026-11-27T14:15:01+00:00] Ejecución completada y validada.
+[2026-11-27T14:15:06+00:00] [66/120] E3 - bbr - rep_04
+Goodput: 0.870 Mbps | Retransmisiones: 0
+[2026-11-27T14:15:43+00:00] Ejecución completada y validada.
+[2026-11-27T14:15:48+00:00] [67/120] E2 - reno - rep_08
+Goodput: 1.527 Mbps | Retransmisiones: 34
+[2026-11-27T14:16:25+00:00] Ejecución completada y validada.
+[2026-11-27T14:16:30+00:00] [68/120] E2 - reno - rep_04
+Goodput: 1.589 Mbps | Retransmisiones: 44
+[2026-11-27T14:17:06+00:00] Ejecución completada y validada.
+[2026-11-27T14:17:11+00:00] [69/120] E0 - bbr - rep_07
+Goodput: 0.419 Mbps | Retransmisiones: 0
+[2026-11-27T14:17:48+00:00] Ejecución completada y validada.
+[2026-11-27T14:17:53+00:00] [70/120] E2 - reno - rep_03
+Goodput: 1.742 Mbps | Retransmisiones: 39
+[2026-11-27T14:18:29+00:00] Ejecución completada y validada.
+[2026-11-27T14:18:34+00:00] [71/120] E3 - reno - rep_10
+Goodput: 6.628 Mbps | Retransmisiones: 30
+[2026-11-27T14:19:11+00:00] Ejecución completada y validada.
+[2026-11-27T14:19:16+00:00] [72/120] E3 - cubic - rep_05
+Goodput: 7.965 Mbps | Retransmisiones: 42
+[2026-11-27T14:19:52+00:00] Ejecución completada y validada.
+[2026-11-27T14:19:57+00:00] [73/120] E3 - cubic - rep_04
+Goodput: 7.944 Mbps | Retransmisiones: 29
+[2026-11-27T14:20:34+00:00] Ejecución completada y validada.
+[2026-11-27T14:20:39+00:00] [74/120] E3 - reno - rep_08
+Goodput: 6.258 Mbps | Retransmisiones: 8
+[2026-11-27T14:21:15+00:00] Ejecución completada y validada.
+[2026-11-27T14:21:20+00:00] [75/120] E1 - cubic - rep_05
+Goodput: 14.286 Mbps | Retransmisiones: 41
+[2026-11-27T14:21:58+00:00] Ejecución completada y validada.
+[2026-11-27T14:22:03+00:00] [76/120] E0 - bbr - rep_06
+Goodput: 2.269 Mbps | Retransmisiones: 0
+[2026-11-27T14:22:39+00:00] Ejecución completada y validada.
+[2026-11-27T14:22:44+00:00] [77/120] E2 - bbr - rep_04
+Goodput: 9.006 Mbps | Retransmisiones: 228
+[2026-11-27T14:23:20+00:00] Ejecución completada y validada.
+[2026-11-27T14:23:25+00:00] [78/120] E1 - cubic - rep_01
+Goodput: 10.451 Mbps | Retransmisiones: 74
+[2026-11-27T14:24:03+00:00] Ejecución completada y validada.
+[2026-11-27T14:24:08+00:00] [79/120] E0 - reno - rep_03
+Goodput: 14.331 Mbps | Retransmisiones: 3
+[2026-11-27T14:24:44+00:00] Ejecución completada y validada.
+[2026-11-27T14:24:49+00:00] [80/120] E1 - bbr - rep_01
+Goodput: 0.242 Mbps | Retransmisiones: 0
+[2026-11-27T14:25:27+00:00] Ejecución completada y validada.
+[2026-11-27T14:25:32+00:00] [81/120] E0 - reno - rep_02
+Goodput: 15.254 Mbps | Retransmisiones: 4
+[2026-11-27T14:26:08+00:00] Ejecución completada y validada.
+[2026-11-27T14:26:13+00:00] [82/120] E1 - cubic - rep_02
+Goodput: 17.157 Mbps | Retransmisiones: 68
+[2026-11-27T14:26:50+00:00] Ejecución completada y validada.
+[2026-11-27T14:26:55+00:00] [83/120] E0 - cubic - rep_07
+Goodput: 14.612 Mbps | Retransmisiones: 24
+[2026-11-27T14:27:31+00:00] Ejecución completada y validada.
+[2026-11-27T14:27:36+00:00] [84/120] E2 - cubic - rep_01
+Goodput: 1.778 Mbps | Retransmisiones: 41
+[2026-11-27T14:28:12+00:00] Ejecución completada y validada.
+[2026-11-27T14:28:17+00:00] [85/120] E0 - cubic - rep_02
+Goodput: 17.727 Mbps | Retransmisiones: 21
+[2026-11-27T14:28:53+00:00] Ejecución completada y validada.
+[2026-11-27T14:28:58+00:00] [86/120] E0 - cubic - rep_01
+Goodput: 15.546 Mbps | Retransmisiones: 18
+[2026-11-27T14:29:35+00:00] Ejecución completada y validada.
+[2026-11-27T14:29:40+00:00] [87/120] E2 - bbr - rep_06
+Goodput: 0.209 Mbps | Retransmisiones: 3
+[2026-11-27T14:30:16+00:00] Ejecución completada y validada.
+[2026-11-27T14:30:21+00:00] [88/120] E1 - reno - rep_03
+Goodput: 13.985 Mbps | Retransmisiones: 6
+[2026-11-27T14:30:57+00:00] Ejecución completada y validada.
+[2026-11-27T14:31:02+00:00] [89/120] E2 - bbr - rep_08
+Goodput: 0.523 Mbps | Retransmisiones: 8
+[2026-11-27T14:31:39+00:00] Ejecución completada y validada.
+[2026-11-27T14:31:44+00:00] [90/120] E3 - bbr - rep_01
+Goodput: 4.100 Mbps | Retransmisiones: 31
+[2026-11-27T14:32:20+00:00] Ejecución completada y validada.
+[2026-11-27T14:32:25+00:00] [91/120] E0 - reno - rep_08
+Goodput: 16.430 Mbps | Retransmisiones: 4
+[2026-11-27T14:33:02+00:00] Ejecución completada y validada.
+[2026-11-27T14:33:08+00:00] [92/120] E3 - cubic - rep_01
+Goodput: 7.335 Mbps | Retransmisiones: 32
+[2026-11-27T14:33:44+00:00] Ejecución completada y validada.
+[2026-11-27T14:33:49+00:00] [93/120] E3 - reno - rep_09
+Goodput: 5.355 Mbps | Retransmisiones: 14
+[2026-11-27T14:34:26+00:00] Ejecución completada y validada.
+[2026-11-27T14:34:31+00:00] [94/120] E0 - reno - rep_07
+Goodput: 17.151 Mbps | Retransmisiones: 4
+[2026-11-27T14:35:07+00:00] Ejecución completada y validada.
+[2026-11-27T14:35:12+00:00] [95/120] E0 - bbr - rep_02
+Goodput: 0.558 Mbps | Retransmisiones: 0
+[2026-11-27T14:35:48+00:00] Ejecución completada y validada.
+[2026-11-27T14:35:53+00:00] [96/120] E0 - bbr - rep_08
+Goodput: 1.082 Mbps | Retransmisiones: 0
+[2026-11-27T14:36:30+00:00] Ejecución completada y validada.
+[2026-11-27T14:36:35+00:00] [97/120] E0 - cubic - rep_10
+Goodput: 17.689 Mbps | Retransmisiones: 14
+[2026-11-27T14:37:11+00:00] Ejecución completada y validada.
+[2026-11-27T14:37:16+00:00] [98/120] E2 - bbr - rep_09
+Goodput: 0.175 Mbps | Retransmisiones: 8
+[2026-11-27T14:37:53+00:00] Ejecución completada y validada.
+[2026-11-27T14:37:58+00:00] [99/120] E2 - bbr - rep_02
+Goodput: 0.348 Mbps | Retransmisiones: 9
+[2026-11-27T14:38:34+00:00] Ejecución completada y validada.
+[2026-11-27T14:38:39+00:00] [100/120] E0 - bbr - rep_09
+Goodput: 1.047 Mbps | Retransmisiones: 0
+[2026-11-27T14:39:16+00:00] Ejecución completada y validada.
+[2026-11-27T14:39:21+00:00] [101/120] E3 - reno - rep_02
+Goodput: 6.383 Mbps | Retransmisiones: 11
+[2026-11-27T14:39:57+00:00] Ejecución completada y validada.
+[2026-11-27T14:40:02+00:00] [102/120] E1 - reno - rep_09
+Goodput: 9.634 Mbps | Retransmisiones: 1
+[2026-11-27T14:40:40+00:00] Ejecución completada y validada.
+[2026-11-27T14:40:45+00:00] [103/120] E0 - cubic - rep_06
+Goodput: 13.189 Mbps | Retransmisiones: 12
+[2026-11-27T14:41:22+00:00] Ejecución completada y validada.
+[2026-11-27T14:41:27+00:00] [104/120] E1 - bbr - rep_05
+Goodput: 1.426 Mbps | Retransmisiones: 0
+[2026-11-27T14:42:04+00:00] Ejecución completada y validada.
+[2026-11-27T14:42:09+00:00] [105/120] E2 - bbr - rep_10
+Goodput: 0.210 Mbps | Retransmisiones: 3
+[2026-11-27T14:42:45+00:00] Ejecución completada y validada.
+[2026-11-27T14:42:50+00:00] [106/120] E0 - reno - rep_06
+Goodput: 14.056 Mbps | Retransmisiones: 4
+[2026-11-27T14:43:26+00:00] Ejecución completada y validada.
+[2026-11-27T14:43:31+00:00] [107/120] E2 - bbr - rep_01
+Goodput: 3.022 Mbps | Retransmisiones: 95
+[2026-11-27T14:44:08+00:00] Ejecución completada y validada.
+[2026-11-27T14:44:13+00:00] [108/120] E1 - bbr - rep_06
+Goodput: 14.356 Mbps | Retransmisiones: 280
+[2026-11-27T14:44:50+00:00] Ejecución completada y validada.
+[2026-11-27T14:44:55+00:00] [109/120] E3 - bbr - rep_03
+Goodput: 6.050 Mbps | Retransmisiones: 25
+[2026-11-27T14:45:31+00:00] Ejecución completada y validada.
+[2026-11-27T14:45:36+00:00] [110/120] E2 - bbr - rep_07
+Goodput: 0.243 Mbps | Retransmisiones: 3
+[2026-11-27T14:46:13+00:00] Ejecución completada y validada.
+[2026-11-27T14:46:18+00:00] [111/120] E1 - reno - rep_07
+Goodput: 10.028 Mbps | Retransmisiones: 1
+[2026-11-27T14:46:55+00:00] Ejecución completada y validada.
+[2026-11-27T14:47:00+00:00] [112/120] E3 - bbr - rep_07
+Goodput: 2.368 Mbps | Retransmisiones: 6
+[2026-11-27T14:47:37+00:00] Ejecución completada y validada.
+[2026-11-27T14:47:42+00:00] [113/120] E1 - bbr - rep_07
+Goodput: 0.279 Mbps | Retransmisiones: 0
+[2026-11-27T14:48:18+00:00] Ejecución completada y validada.
+[2026-11-27T14:48:23+00:00] [114/120] E2 - cubic - rep_04
+Goodput: 1.360 Mbps | Retransmisiones: 35
+[2026-11-27T14:48:59+00:00] Ejecución completada y validada.
+[2026-11-27T14:49:04+00:00] [115/120] E2 - cubic - rep_06
+Goodput: 1.394 Mbps | Retransmisiones: 38
+[2026-11-27T14:49:41+00:00] Ejecución completada y validada.
+[2026-11-27T14:49:46+00:00] [116/120] E2 - cubic - rep_09
+Goodput: 1.639 Mbps | Retransmisiones: 45
+[2026-11-27T14:50:22+00:00] Ejecución completada y validada.
+[2026-11-27T14:50:27+00:00] [117/120] E2 - reno - rep_05
+Goodput: 1.674 Mbps | Retransmisiones: 42
+[2026-11-27T14:51:03+00:00] Ejecución completada y validada.
+[2026-11-27T14:51:08+00:00] [118/120] E1 - reno - rep_06
+Goodput: 13.644 Mbps | Retransmisiones: 14
+[2026-11-27T14:51:45+00:00] Ejecución completada y validada.
+[2026-11-27T14:51:50+00:00] [119/120] E1 - cubic - rep_07
+Goodput: 9.916 Mbps | Retransmisiones: 87
+[2026-11-27T14:52:27+00:00] Ejecución completada y validada.
+[2026-11-27T14:52:32+00:00] [120/120] E3 - cubic - rep_10
+Goodput: 9.060 Mbps | Retransmisiones: 24
+[2026-11-27T14:53:10+00:00] Ejecución completada y validada.
+[2026-11-27T14:53:15+00:00] === Resumen de la sesión ===
+[2026-11-27T14:53:15+00:00] Ejecuciones nuevas: 120
+[2026-11-27T14:53:15+00:00] Ejecuciones anteriores conservadas: 0
+[2026-11-27T14:53:15+00:00] Ejecuciones completas recorridas: 120/120
+[2026-11-27T14:53:15+00:00] === Sesión experimental finalizada ===

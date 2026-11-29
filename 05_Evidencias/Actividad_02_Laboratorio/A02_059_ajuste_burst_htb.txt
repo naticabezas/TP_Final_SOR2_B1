@@ -1,0 +1,15 @@
+=== Ajuste de burst y cburst de HTB ===
+2026-11-26T18:57:52+00:00
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 39713041 bytes 27574 pkt (dropped 43889, overlimits 9103 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200
+ Sent 39713041 bytes 27574 pkt (dropped 43889, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+class htb 1:10 root leaf 10: prio 0 rate 20Mbit ceil 20Mbit burst 32Kb cburst 32Kb 
+ Sent 39713041 bytes 27574 pkt (dropped 43889, overlimits 9103 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 27574 borrowed: 0 giants: 0
+ tokens: 9587 ctokens: 9587
+

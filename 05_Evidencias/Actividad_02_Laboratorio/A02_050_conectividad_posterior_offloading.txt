@@ -1,0 +1,23 @@
+=== Conectividad posterior a la desactivación de offloading ===
+2026-11-26T17:53:35+00:00
+=== sender_a -> receiver ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+64 bytes from 10.0.3.2: icmp_seq=1 ttl=63 time=0.080 ms
+64 bytes from 10.0.3.2: icmp_seq=2 ttl=63 time=0.096 ms
+64 bytes from 10.0.3.2: icmp_seq=3 ttl=63 time=0.116 ms
+64 bytes from 10.0.3.2: icmp_seq=4 ttl=63 time=0.135 ms
+
+--- 10.0.3.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3182ms
+rtt min/avg/max/mdev = 0.080/0.106/0.135/0.020 ms
+
+=== sender_b -> receiver ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+64 bytes from 10.0.3.2: icmp_seq=1 ttl=63 time=0.084 ms
+64 bytes from 10.0.3.2: icmp_seq=2 ttl=63 time=0.237 ms
+64 bytes from 10.0.3.2: icmp_seq=3 ttl=63 time=0.052 ms
+64 bytes from 10.0.3.2: icmp_seq=4 ttl=63 time=0.100 ms
+
+--- 10.0.3.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3108ms
+rtt min/avg/max/mdev = 0.052/0.118/0.237/0.070 ms

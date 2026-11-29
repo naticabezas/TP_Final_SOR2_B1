@@ -1,0 +1,89 @@
+[2026-11-27T03:38:37+00:00] === Inicio de sesión experimental ===
+[2026-11-27T03:38:37+00:00] Modo: pilot
+[2026-11-27T03:38:37+00:00] Kernel: 6.8.0-151-generic
+[2026-11-27T03:38:37+00:00] Ejecuciones previstas: 12
+[2026-11-27T03:38:37+00:00] Directorio: /home/labuser/tcp-lab/results/pilot
+[2026-11-27T03:38:37+00:00] Verificando infraestructura experimental...
+[2026-11-27T03:38:37+00:00] Infraestructura verificada correctamente.
+[2026-11-27T03:38:37+00:00] Manifiesto generado: 12 ejecuciones.
+[2026-11-27T03:38:37+00:00] Iniciando servidores iperf3...
+[2026-11-27T03:38:38+00:00] Servidores iniciados correctamente.
+[2026-11-27T03:38:38+00:00] [1/12] E1 - cubic - rep_01
+Goodput: 19.128 Mbps | Retransmisiones: 13
+[2026-11-27T03:39:15+00:00] Ejecución completada y validada.
+[2026-11-27T03:39:20+00:00] Límite de ejecuciones de esta sesión alcanzado.
+[2026-11-27T03:39:20+00:00] === Resumen de la sesión ===
+[2026-11-27T03:39:20+00:00] Ejecuciones nuevas: 1
+[2026-11-27T03:39:20+00:00] Ejecuciones anteriores conservadas: 0
+[2026-11-27T03:39:20+00:00] Ejecuciones completas recorridas: 1/12
+[2026-11-27T03:39:20+00:00] === Sesión experimental finalizada ===
+[2026-11-27T03:45:55+00:00] === Inicio de sesión experimental ===
+[2026-11-27T03:45:55+00:00] Modo: pilot
+[2026-11-27T03:45:55+00:00] Kernel: 6.8.0-151-generic
+[2026-11-27T03:45:55+00:00] Ejecuciones previstas: 12
+[2026-11-27T03:45:55+00:00] Directorio: /home/labuser/tcp-lab/results/pilot
+[2026-11-27T03:45:55+00:00] Verificando infraestructura experimental...
+[2026-11-27T03:45:55+00:00] Infraestructura verificada correctamente.
+[2026-11-27T03:45:55+00:00] Se conserva el orden experimental existente.
+[2026-11-27T03:45:55+00:00] Iniciando servidores iperf3...
+[2026-11-27T03:45:56+00:00] Servidores iniciados correctamente.
+[2026-11-27T03:45:56+00:00] [1/12] Ejecución existente validada.
+[2026-11-27T03:45:56+00:00] [2/12] E0 - cubic - rep_01
+Goodput: 19.117 Mbps | Retransmisiones: 12
+[2026-11-27T03:46:33+00:00] Ejecución completada y validada.
+[2026-11-27T03:46:38+00:00] [3/12] E0 - reno - rep_01
+Goodput: 19.140 Mbps | Retransmisiones: 6
+[2026-11-27T03:47:15+00:00] Ejecución completada y validada.
+[2026-11-27T03:47:20+00:00] [4/12] E1 - bbr - rep_01
+Goodput: 18.718 Mbps | Retransmisiones: 309
+[2026-11-27T03:47:56+00:00] Ejecución completada y validada.
+[2026-11-27T03:48:02+00:00] [5/12] E3 - cubic - rep_01
+Goodput: 11.273 Mbps | Retransmisiones: 11
+[2026-11-27T03:48:38+00:00] Ejecución completada y validada.
+[2026-11-27T03:48:43+00:00] Límite de ejecuciones de esta sesión alcanzado.
+[2026-11-27T03:48:43+00:00] === Resumen de la sesión ===
+[2026-11-27T03:48:43+00:00] Ejecuciones nuevas: 4
+[2026-11-27T03:48:43+00:00] Ejecuciones anteriores conservadas: 1
+[2026-11-27T03:48:44+00:00] Ejecuciones completas recorridas: 5/12
+[2026-11-27T03:48:44+00:00] === Sesión experimental finalizada ===
+[2026-11-27T12:12:14+00:00] === Inicio de sesión experimental ===
+[2026-11-27T12:12:14+00:00] Modo: pilot
+[2026-11-27T12:12:14+00:00] Kernel: 6.8.0-151-generic
+[2026-11-27T12:12:14+00:00] Ejecuciones previstas: 12
+[2026-11-27T12:12:14+00:00] Directorio: /home/labuser/tcp-lab/results/pilot
+[2026-11-27T12:12:14+00:00] Verificando infraestructura experimental...
+[2026-11-27T12:12:14+00:00] Infraestructura verificada correctamente.
+[2026-11-27T12:12:14+00:00] Se conserva el orden experimental existente.
+[2026-11-27T12:12:14+00:00] Iniciando servidores iperf3...
+[2026-11-27T12:12:15+00:00] Servidores iniciados correctamente.
+[2026-11-27T12:12:15+00:00] [1/12] Ejecución existente validada.
+[2026-11-27T12:12:15+00:00] [2/12] Ejecución existente validada.
+[2026-11-27T12:12:15+00:00] [3/12] Ejecución existente validada.
+[2026-11-27T12:12:15+00:00] [4/12] Ejecución existente validada.
+[2026-11-27T12:12:16+00:00] [5/12] Ejecución existente validada.
+[2026-11-27T12:12:16+00:00] [6/12] E3 - reno - rep_01
+Goodput: 10.055 Mbps | Retransmisiones: 19
+[2026-11-27T12:12:52+00:00] Ejecución completada y validada.
+[2026-11-27T12:12:57+00:00] [7/12] E2 - cubic - rep_01
+Goodput: 1.919 Mbps | Retransmisiones: 55
+[2026-11-27T12:13:34+00:00] Ejecución completada y validada.
+[2026-11-27T12:13:39+00:00] [8/12] E2 - reno - rep_01
+Goodput: 2.163 Mbps | Retransmisiones: 50
+[2026-11-27T12:14:15+00:00] Ejecución completada y validada.
+[2026-11-27T12:14:20+00:00] [9/12] E1 - reno - rep_01
+Goodput: 15.603 Mbps | Retransmisiones: 32
+[2026-11-27T12:14:56+00:00] Ejecución completada y validada.
+[2026-11-27T12:15:02+00:00] [10/12] E3 - bbr - rep_01
+Goodput: 4.283 Mbps | Retransmisiones: 9
+[2026-11-27T12:15:38+00:00] Ejecución completada y validada.
+[2026-11-27T12:15:43+00:00] [11/12] E2 - bbr - rep_01
+Goodput: 2.547 Mbps | Retransmisiones: 74
+[2026-11-27T12:16:20+00:00] Ejecución completada y validada.
+[2026-11-27T12:16:25+00:00] [12/12] E0 - bbr - rep_01
+Goodput: 5.229 Mbps | Retransmisiones: 0
+[2026-11-27T12:17:01+00:00] Ejecución completada y validada.
+[2026-11-27T12:17:06+00:00] === Resumen de la sesión ===
+[2026-11-27T12:17:06+00:00] Ejecuciones nuevas: 7
+[2026-11-27T12:17:06+00:00] Ejecuciones anteriores conservadas: 5
+[2026-11-27T12:17:06+00:00] Ejecuciones completas recorridas: 12/12
+[2026-11-27T12:17:06+00:00] === Sesión experimental finalizada ===

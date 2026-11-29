@@ -1,0 +1,104 @@
+=== Reconstrucción automatizada del laboratorio ===
+2026-11-26T20:00:49+00:00
+
+=== Eliminación de la topología ===
+=== Eliminación de la topología experimental ===
+Eliminando namespace: sender_a
+Eliminando namespace: sender_b
+Eliminando namespace: router
+Eliminando namespace: receiver
+
+=== Limpieza finalizada correctamente ===
+Namespaces restantes:
+
+=== Reconstrucción de la topología ===
+=== Creación de la topología experimental ===
+[1/7] Creando Network Namespaces...
+[2/7] Activando interfaces loopback...
+[3/7] Creando interfaces veth...
+[4/7] Asignando interfaces...
+[5/7] Configurando direcciones IPv4...
+[6/7] Activando interfaces virtuales...
+[7/7] Configurando enrutamiento...
+net.ipv4.ip_forward = 1
+
+=== Topología creada correctamente ===
+receiver (id: 3)
+router (id: 1)
+sender_b (id: 2)
+sender_a (id: 0)
+
+=== Configuración del cuello de botella ===
+=== Configuración del cuello de botella ===
+[1/5] Verificando topología experimental...
+[2/5] Cargando módulos HTB y NetEm...
+[3/5] Desactivando TSO, GSO y GRO...
+Offloading desactivado: sender_a / a-eth0
+Offloading desactivado: sender_b / b-eth0
+Offloading desactivado: router / r-eth0
+Offloading desactivado: router / r-eth1
+Offloading desactivado: router / r-eth2
+Offloading desactivado: receiver / rx-eth0
+[4/5] Configurando cuello de botella de 20 Mbps...
+[5/5] Verificando configuración final...
+
+=== Estado de offloading ===
+--- sender_a / a-eth0 ---
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+--- sender_b / b-eth0 ---
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+--- router / r-eth0 ---
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+--- router / r-eth1 ---
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+--- router / r-eth2 ---
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+--- receiver / rx-eth0 ---
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+
+=== Disciplinas de cola ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Configuración del cuello de botella finalizada ===
+
+=== Verificación de conectividad ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+64 bytes from 10.0.3.2: icmp_seq=1 ttl=63 time=0.276 ms
+64 bytes from 10.0.3.2: icmp_seq=2 ttl=63 time=0.056 ms
+64 bytes from 10.0.3.2: icmp_seq=3 ttl=63 time=0.140 ms
+64 bytes from 10.0.3.2: icmp_seq=4 ttl=63 time=0.317 ms
+
+--- 10.0.3.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3117ms
+rtt min/avg/max/mdev = 0.056/0.197/0.317/0.104 ms
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+64 bytes from 10.0.3.2: icmp_seq=1 ttl=63 time=0.138 ms
+64 bytes from 10.0.3.2: icmp_seq=2 ttl=63 time=0.196 ms
+64 bytes from 10.0.3.2: icmp_seq=3 ttl=63 time=0.294 ms
+64 bytes from 10.0.3.2: icmp_seq=4 ttl=63 time=0.109 ms
+
+--- 10.0.3.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3073ms
+rtt min/avg/max/mdev = 0.109/0.184/0.294/0.070 ms
+
+=== Reconstrucción finalizada ===

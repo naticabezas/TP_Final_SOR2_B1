@@ -1,0 +1,72 @@
+=== Escenario E0 - CUBIC ===
+=== 2026-11-28T01:51:35+00:00 === | rtt:103.466/0.611 mss:1448 cwnd:180 ssthresh:116 busy:894ms minrtt:20.259 snd_wnd:711552 
+=== 2026-11-28T01:51:36+00:00 === | rtt:97.594/0.492 mss:1448 cwnd:165 ssthresh:158 busy:1932ms retrans:0/11 minrtt:20.259 snd_wnd:1839104 
+=== 2026-11-28T01:51:37+00:00 === | rtt:118.45/2.288 mss:1448 cwnd:194 ssthresh:158 busy:2970ms retrans:0/11 minrtt:20.259 snd_wnd:2741120 
+=== 2026-11-28T01:51:38+00:00 === | rtt:127.744/0.711 mss:1448 cwnd:213 ssthresh:158 busy:4003ms retrans:0/11 minrtt:20.259 snd_wnd:2741120 
+=== 2026-11-28T01:51:39+00:00 === | rtt:95.215/0.85 mss:1448 cwnd:157 ssthresh:152 busy:5036ms retrans:0/14 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:40+00:00 === | rtt:98.026/0.937 mss:1448 cwnd:162 ssthresh:152 busy:6082ms retrans:0/14 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:41+00:00 === | rtt:101.385/0.524 mss:1448 cwnd:168 ssthresh:152 busy:7127ms retrans:0/14 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:42+00:00 === | rtt:104.928/0.152 mss:1448 cwnd:173 ssthresh:152 busy:8168ms retrans:0/14 minrtt:20.259 snd_wnd:2741120 
+=== 2026-11-28T01:51:43+00:00 === | rtt:114.275/4.712 mss:1448 cwnd:187 ssthresh:152 busy:9248ms retrans:0/14 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:44+00:00 === | rtt:127.685/0.149 mss:1448 cwnd:215 ssthresh:152 busy:10290ms retrans:0/14 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:45+00:00 === | rtt:102.5/0.424 mss:1448 cwnd:172 ssthresh:154 busy:11324ms retrans:0/19 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:46+00:00 === | rtt:117.774/0.579 mss:1448 cwnd:197 ssthresh:154 busy:12364ms retrans:0/19 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:47+00:00 === | rtt:127.259/0.125 mss:1448 cwnd:212 ssthresh:154 busy:13396ms retrans:0/19 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:48+00:00 === | rtt:91.744/0.14 mss:1448 cwnd:153 ssthresh:152 busy:14432ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:49+00:00 === | rtt:102.934/0.168 mss:1448 cwnd:171 ssthresh:152 busy:15469ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:51+00:00 === | rtt:109.218/0.174 mss:1448 cwnd:181 ssthresh:152 busy:16500ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:52+00:00 === | rtt:112.206/0.335 mss:1448 cwnd:185 ssthresh:152 busy:17538ms retrans:0/21 minrtt:20.259 snd_wnd:2741120 
+=== 2026-11-28T01:51:53+00:00 === | rtt:112.409/0.416 mss:1448 cwnd:185 ssthresh:152 busy:18581ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:54+00:00 === | rtt:112.151/0.193 mss:1448 cwnd:185 ssthresh:152 busy:19613ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:55+00:00 === | rtt:113.399/0.292 mss:1448 cwnd:187 ssthresh:152 busy:20646ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:56+00:00 === | rtt:117.616/0.263 mss:1448 cwnd:195 ssthresh:152 busy:21683ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:57+00:00 === | rtt:124.573/0.685 mss:1448 cwnd:209 ssthresh:152 busy:22715ms retrans:0/21 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:58+00:00 === | rtt:96.546/0.367 mss:1448 cwnd:162 ssthresh:154 busy:23753ms retrans:0/25 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:51:59+00:00 === | rtt:113.608/0.426 mss:1448 cwnd:190 ssthresh:154 busy:24788ms retrans:0/25 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:00+00:00 === | rtt:129.191/2.518 mss:1448 cwnd:208 ssthresh:154 busy:25823ms retrans:0/25 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:01+00:00 === | rtt:130.292/0.122 mss:1448 cwnd:216 ssthresh:154 busy:26857ms retrans:0/25 minrtt:20.259 snd_wnd:2741120 
+=== 2026-11-28T01:52:02+00:00 === | rtt:98.507/0.519 mss:1448 cwnd:164 ssthresh:152 busy:27888ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:03+00:00 === | rtt:108.35/1.326 mss:1448 cwnd:177 ssthresh:152 busy:28921ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:04+00:00 === | rtt:111.106/0.276 mss:1448 cwnd:184 ssthresh:152 busy:29961ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:05+00:00 === | rtt:112.477/0.395 mss:1448 cwnd:185 ssthresh:152 busy:30997ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:06+00:00 === | rtt:116.671/2.436 mss:1448 cwnd:185 ssthresh:152 busy:32032ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:07+00:00 === | rtt:112.653/0.186 mss:1448 cwnd:186 ssthresh:152 busy:33067ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:08+00:00 === | rtt:115.548/0.733 mss:1448 cwnd:191 ssthresh:152 busy:34101ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+=== 2026-11-28T01:52:09+00:00 === | rtt:121.131/0.226 mss:1448 cwnd:202 ssthresh:152 busy:35134ms retrans:0/27 minrtt:20.259 snd_wnd:2742528 
+
+=== Escenario E2 - CUBIC ===
+=== 2026-11-28T02:09:45+00:00 === | rtt:63.812/5.625 mss:1448 cwnd:140 busy:274ms minrtt:50.145 snd_wnd:294656 
+=== 2026-11-28T02:09:46+00:00 === | rtt:50.642/0.539 mss:1448 cwnd:29 ssthresh:27 busy:1308ms rwnd_limited:48ms(3.7%) retrans:0/9 minrtt:50.105 snd_wnd:2921344 
+=== 2026-11-28T02:09:47+00:00 === | rtt:51.092/0.643 mss:1448 cwnd:10 ssthresh:10 busy:2338ms rwnd_limited:48ms(2.1%) retrans:1/15 minrtt:50.105 snd_wnd:3350912 
+=== 2026-11-28T02:09:48+00:00 === | rtt:51.192/1.049 mss:1448 cwnd:9 ssthresh:9 busy:3375ms rwnd_limited:48ms(1.4%) retrans:1/17 minrtt:50 snd_wnd:3362816 
+=== 2026-11-28T02:09:49+00:00 === | rtt:51.162/0.623 mss:1448 cwnd:12 ssthresh:9 busy:4408ms rwnd_limited:48ms(1.1%) retrans:0/18 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:09:51+00:00 === | rtt:50.892/0.155 mss:1448 cwnd:8 ssthresh:5 busy:5440ms rwnd_limited:48ms(0.9%) retrans:0/21 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:09:52+00:00 === | rtt:51.15/0.782 mss:1448 cwnd:4 ssthresh:4 busy:6472ms rwnd_limited:48ms(0.7%) retrans:0/25 minrtt:50 snd_wnd:3357568 
+=== 2026-11-28T02:09:53+00:00 === | rtt:52.577/3.037 mss:1448 cwnd:9 ssthresh:2 busy:7503ms rwnd_limited:48ms(0.6%) retrans:0/27 minrtt:50 snd_wnd:3355776 
+=== 2026-11-28T02:09:54+00:00 === | rtt:50.932/0.275 mss:1448 cwnd:16 ssthresh:7 busy:8535ms rwnd_limited:48ms(0.6%) retrans:0/28 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:09:55+00:00 === | rtt:53.071/4.144 mss:1448 cwnd:10 ssthresh:7 busy:9567ms rwnd_limited:48ms(0.5%) retrans:0/31 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:09:56+00:00 === | rtt:50.888/0.273 mss:1448 cwnd:12 ssthresh:9 busy:10600ms rwnd_limited:48ms(0.5%) retrans:0/33 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:09:57+00:00 === | rtt:51.009/0.154 mss:1448 cwnd:12 ssthresh:7 busy:11630ms rwnd_limited:48ms(0.4%) retrans:0/35 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:09:58+00:00 === | rtt:51.035/0.382 mss:1448 cwnd:11 ssthresh:15 busy:12663ms rwnd_limited:48ms(0.4%) retrans:1/36 minrtt:50 snd_wnd:3355776 
+=== 2026-11-28T02:09:59+00:00 === | rtt:50.93/0.175 mss:1448 cwnd:14 ssthresh:11 busy:13693ms rwnd_limited:48ms(0.4%) retrans:0/38 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:00+00:00 === | rtt:51.127/0.744 mss:1448 cwnd:13 ssthresh:9 busy:14726ms rwnd_limited:48ms(0.3%) retrans:0/40 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:01+00:00 === | rtt:58.929/12.74 mss:1448 cwnd:11 ssthresh:10 busy:15759ms rwnd_limited:48ms(0.3%) retrans:0/42 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:02+00:00 === | rtt:51.263/1.073 mss:1448 cwnd:7 ssthresh:6 busy:16790ms rwnd_limited:48ms(0.3%) retrans:0/45 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:03+00:00 === | rtt:53.061/4.558 mss:1448 cwnd:6 ssthresh:4 busy:17828ms rwnd_limited:48ms(0.3%) retrans:0/48 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:04+00:00 === | rtt:50.799/0.299 mss:1448 cwnd:11 ssthresh:9 busy:18865ms rwnd_limited:48ms(0.3%) retrans:0/49 minrtt:50 snd_wnd:3361920 
+=== 2026-11-28T02:10:05+00:00 === | rtt:50.873/0.55 mss:1448 cwnd:14 ssthresh:14 busy:19902ms rwnd_limited:48ms(0.2%) retrans:1/50 minrtt:50 snd_wnd:3362816 
+=== 2026-11-28T02:10:06+00:00 === | rtt:51.244/0.903 mss:1448 cwnd:9 ssthresh:8 busy:20935ms rwnd_limited:48ms(0.2%) retrans:0/53 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:07+00:00 === | rtt:51.014/0.547 mss:1448 cwnd:10 ssthresh:9 busy:21966ms rwnd_limited:48ms(0.2%) retrans:0/55 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:08+00:00 === | rtt:51.959/1.377 mss:1448 cwnd:10 ssthresh:9 busy:22997ms rwnd_limited:48ms(0.2%) retrans:0/57 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:09+00:00 === | rtt:54.264/6.282 mss:1448 cwnd:15 ssthresh:12 busy:24031ms rwnd_limited:48ms(0.2%) retrans:0/58 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:10+00:00 === | rtt:51.274/0.93 mss:1448 cwnd:12 ssthresh:7 busy:25062ms rwnd_limited:48ms(0.2%) retrans:0/62 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:11+00:00 === | rtt:51.699/0.844 mss:1448 cwnd:11 ssthresh:11 busy:26092ms rwnd_limited:48ms(0.2%) retrans:1/64 minrtt:50 snd_wnd:3358720 
+=== 2026-11-28T02:10:12+00:00 === | rtt:51.096/0.275 mss:1448 cwnd:16 ssthresh:13 busy:27124ms rwnd_limited:48ms(0.2%) retrans:0/65 minrtt:50 snd_wnd:3349760 
+=== 2026-11-28T02:10:13+00:00 === | rtt:50.866/0.353 mss:1448 cwnd:10 ssthresh:9 busy:28155ms rwnd_limited:48ms(0.2%) retrans:0/68 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:14+00:00 === | rtt:55.125/7.755 mss:1448 cwnd:6 ssthresh:5 busy:29189ms rwnd_limited:48ms(0.2%) retrans:0/71 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:15+00:00 === | rtt:51.269/0.357 mss:1448 cwnd:10 ssthresh:5 busy:30221ms rwnd_limited:48ms(0.2%) retrans:0/73 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:16+00:00 === | rtt:51.54/1.568 mss:1448 cwnd:11 ssthresh:7 busy:31251ms rwnd_limited:48ms(0.2%) retrans:0/75 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:17+00:00 === | rtt:50.828/0.242 mss:1448 cwnd:11 ssthresh:7 busy:32281ms rwnd_limited:48ms(0.1%) retrans:0/77 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:18+00:00 === | rtt:52.244/3.433 mss:1448 cwnd:10 ssthresh:9 busy:33314ms rwnd_limited:48ms(0.1%) retrans:0/80 minrtt:50 snd_wnd:3364224 
+=== 2026-11-28T02:10:19+00:00 === | rtt:51.257/1.148 mss:1448 cwnd:11 ssthresh:9 busy:34351ms rwnd_limited:48ms(0.1%) retrans:0/83 minrtt:50 snd_wnd:3364224 
+

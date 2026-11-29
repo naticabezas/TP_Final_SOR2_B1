@@ -1,0 +1,282 @@
+=== 2026-11-27T14:40:45+00:00 ===
+timestamp_epoch=1795790445.243481934
+Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+
+=== 2026-11-27T14:40:46+00:00 ===
+timestamp_epoch=1795790446.259801766
+Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                        
+0      0           10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:903 lastrcv:680 lastack:680 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      286704      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:510 rtt:148.605/17.13 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:33 ssthresh:28 bytes_sent:220133 bytes_acked:172350 segs_out:155 segs_in:90 data_segs_out:153 send 2572403bps lastsnd:6 lastrcv:843 lastack:6 pacing_rate 3086880bps delivery_rate 1020888bps delivered:121 busy:843ms unacked:33 rcv_space:14480 rcv_ssthresh:64088 notsent:238920 minrtt:27.008 snd_wnd:270976  
+
+=== 2026-11-27T14:40:47+00:00 ===
+timestamp_epoch=1795790447.328041997
+Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0           10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:1970 lastrcv:1747 lastack:1747 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      291048      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:590 rtt:146.689/48.372 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:48 ssthresh:28 bytes_sent:693629 bytes_acked:624126 segs_out:482 segs_in:205 data_segs_out:480 send 3790550bps lastrcv:1910 pacing_rate 4548640bps delivery_rate 5847744bps delivered:433 busy:1910ms unacked:48 rcv_space:14480 rcv_ssthresh:64088 notsent:221544 minrtt:20.238 snd_wnd:547200                     
+
+=== 2026-11-27T14:40:48+00:00 ===
+timestamp_epoch=1795790448.343104399
+Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0           10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:2987 lastrcv:2764 lastack:2764 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      492320      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:468 rtt:82.137/76.293 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:70 ssthresh:28 bytes_sent:1371293 bytes_acked:1269934 segs_out:950 segs_in:250 data_segs_out:948 send 9872287bps lastsnd:1 lastrcv:2927 lastack:1 pacing_rate 11846720bps delivery_rate 9569440bps delivered:879 busy:2927ms unacked:70 rcv_space:14480 rcv_ssthresh:64088 notsent:390960 minrtt:20.238 snd_wnd:547200
+
+=== 2026-11-27T14:40:49+00:00 ===
+timestamp_epoch=1795790449.361135323
+Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0           10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:4004 lastrcv:3781 lastack:3781 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      935408      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:288 rtt:84.491/0.446 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:147 ssthresh:28 bytes_sent:3711261 bytes_acked:3498406 segs_out:2566 segs_in:1008 data_segs_out:2564 send 20154194bps lastsnd:1 lastrcv:3944 lastack:1 pacing_rate 24184888bps delivery_rate 19017520bps delivered:2418 busy:3944ms unacked:147 rcv_space:14480 rcv_ssthresh:64088 notsent:722552 minrtt:20.238 snd_wnd:547200
+
+=== 2026-11-27T14:40:50+00:00 ===
+timestamp_epoch=1795790450.377407199
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:5020 lastrcv:4797 lastack:4797 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1356776      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:332 rtt:131.433/0.18 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:200 ssthresh:158 bytes_sent:6220645 bytes_retrans:5792 bytes_acked:5813758 segs_out:4299 segs_in:1905 data_segs_out:4297 send 17627232bps lastsnd:2 lastrcv:4960 lastack:2 pacing_rate 29084848bps delivery_rate 19001120bps delivered:4094 busy:4960ms unacked:277 retrans:4/4 lost:4 sacked:77 rcv_space:14480 rcv_ssthresh:64088 notsent:955680 minrtt:20.238 snd_wnd:710016
+
+=== 2026-11-27T14:40:51+00:00 ===
+timestamp_epoch=1795790451.416955729
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:6061 lastrcv:5838 lastack:5838 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1757872      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:714 rtt:298.628/25.567 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:178 ssthresh:158 bytes_sent:7119853 bytes_retrans:15928 bytes_acked:6846182 segs_out:4920 segs_in:2374 data_segs_out:4918 send 6904751bps lastrcv:6000 pacing_rate 8285688bps delivery_rate 3563064bps delivered:4730 busy:6000ms unacked:178 retrans:0/11 rcv_space:14480 rcv_ssthresh:64088 notsent:1500128 minrtt:20.238 snd_wnd:1690368
+
+=== 2026-11-27T14:40:52+00:00 ===
+timestamp_epoch=1795790452.545128541
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:7185 lastrcv:6962 lastack:6962 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1859232      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:911 rtt:469.988/24.716 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:201 ssthresh:158 bytes_sent:7703397 bytes_retrans:15928 bytes_acked:7396422 segs_out:5323 segs_in:2754 data_segs_out:5321 send 4954135bps lastsnd:7 lastrcv:7124 lastack:7 pacing_rate 5944960bps delivery_rate 3222424bps delivered:5110 busy:7124ms unacked:201 retrans:0/11 rcv_space:14480 rcv_ssthresh:64088 notsent:1568184 minrtt:20.238 snd_wnd:2790784
+
+=== 2026-11-27T14:40:53+00:00 ===
+timestamp_epoch=1795790453.562573136
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:8205 lastrcv:7982 lastack:7982 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1904120      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:1252 rtt:488.754/70.622 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:217 ssthresh:158 bytes_sent:8398437 bytes_retrans:15928 bytes_acked:8068294 segs_out:5803 segs_in:2821 data_segs_out:5801 send 5143135bps lastrcv:8146 pacing_rate 6171744bps delivery_rate 3343032bps delivered:5574 busy:8146ms unacked:217 retrans:0/11 rcv_space:14480 rcv_ssthresh:64088 notsent:1589904 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:40:54+00:00 ===
+timestamp_epoch=1795790454.610280679
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                           
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:9255 lastrcv:9032 lastack:9032 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1922944      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:1165 rtt:517.031/80.276 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:154 ssthresh:154 bytes_sent:9006597 bytes_retrans:17376 bytes_acked:8766230 segs_out:6223 segs_in:2881 data_segs_out:6221 send 3450346bps lastsnd:1 lastrcv:9194 lastack:1 pacing_rate 4140408bps delivery_rate 3624968bps delivered:6056 busy:9194ms unacked:154 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1699952 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:40:55+00:00 ===
+timestamp_epoch=1795790455.674194262
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:10318 lastrcv:10095 lastack:10095 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1381392      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:903 rtt:341.449/53.484 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:169 ssthresh:154 bytes_sent:9569869 bytes_retrans:17376 bytes_acked:9307782 segs_out:6612 segs_in:2927 data_segs_out:6610 send 5733495bps lastrcv:10258 pacing_rate 6880184bps delivery_rate 3864552bps delivered:6430 busy:10258ms unacked:169 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1136680 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:40:56+00:00 ===
+timestamp_epoch=1795790456.727606730
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:11371 lastrcv:11148 lastack:11148 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1348088      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:829 rtt:395.443/21.793 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:181 ssthresh:154 bytes_sent:10272149 bytes_retrans:17376 bytes_acked:9992686 segs_out:7097 segs_in:2987 data_segs_out:7095 send 5302165bps lastrcv:11311 pacing_rate 6362584bps delivery_rate 4117248bps delivered:6903 busy:11311ms unacked:181 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1086000 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:40:57+00:00 ===
+timestamp_epoch=1795790457.744843453
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:12388 lastrcv:12165 lastack:12165 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1818688      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:331 rtt:113.283/0.065 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:187 ssthresh:154 bytes_sent:12481797 bytes_retrans:17376 bytes_acked:12193646 segs_out:8623 segs_in:3699 data_segs_out:8621 send 19122092bps lastsnd:1 lastrcv:12328 lastack:1 pacing_rate 22946456bps delivery_rate 19129688bps delivered:8423 busy:12328ms unacked:187 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1547912 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:40:58+00:00 ===
+timestamp_epoch=1795790458.761365509
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:13404 lastrcv:13181 lastack:13181 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1407456      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:315 rtt:113.136/0.108 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:187 ssthresh:154 bytes_sent:14912989 bytes_retrans:17376 bytes_acked:14624838 segs_out:10302 segs_in:4553 data_segs_out:10300 send 19146938bps lastrcv:13344 pacing_rate 22976144bps delivery_rate 19124624bps delivered:10102 busy:13344ms unacked:187 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1136680 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:40:59+00:00 ===
+timestamp_epoch=1795790459.776455662
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:14418 lastrcv:14195 lastack:14195 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1594248      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:314 rtt:113.144/0.139 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:187 ssthresh:154 bytes_sent:17332597 bytes_retrans:17376 bytes_acked:17044446 segs_out:11973 segs_in:5398 data_segs_out:11971 send 19145584bps lastsnd:1 lastrcv:14357 lastack:1 pacing_rate 22974520bps delivery_rate 19017816bps delivered:11773 busy:14357ms unacked:187 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1323472 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:41:00+00:00 ===
+timestamp_epoch=1795790460.792666408
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:15435 lastrcv:15212 lastack:15212 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1768008      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:315 rtt:114.616/0.22 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:189 ssthresh:154 bytes_sent:19768133 bytes_retrans:17376 bytes_acked:19477086 segs_out:13655 segs_in:6257 data_segs_out:13653 send 19101836bps lastsnd:1 lastrcv:15374 lastack:1 pacing_rate 22922200bps delivery_rate 19045336bps delivered:13453 busy:15374ms unacked:189 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1494336 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:41:01+00:00 ===
+timestamp_epoch=1795790461.820262095
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:16463 lastrcv:16240 lastack:16240 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1277136      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:1903 rtt:634.804/80.656 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:194 ssthresh:154 bytes_sent:20266245 bytes_retrans:17376 bytes_acked:19967958 segs_out:13999 segs_in:6304 data_segs_out:13997 send 3540142bps lastrcv:16402 pacing_rate 4248168bps delivery_rate 3452032bps delivered:13792 busy:16402ms unacked:194 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:996224 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:41:02+00:00 ===
+timestamp_epoch=1795790462.836421871
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:17479 lastrcv:17256 lastack:17256 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1453792      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:439 rtt:125.294/0.094 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:209 ssthresh:154 bytes_sent:22717709 bytes_retrans:17376 bytes_acked:22397702 segs_out:15692 segs_in:7170 data_segs_out:15690 send 19323000bps lastsnd:1 lastrcv:17419 lastack:1 pacing_rate 23187576bps delivery_rate 19138696bps delivered:15470 busy:17419ms unacked:209 retrans:0/12 rcv_space:14480 rcv_ssthresh:64088 notsent:1151160 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:41:03+00:00 ===
+timestamp_epoch=1795790463.853033533
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:18498 lastrcv:18275 lastack:18275 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1754976      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:308 rtt:95.746/0.141 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:161 ssthresh:154 bytes_sent:25092429 bytes_retrans:23168 bytes_acked:24836134 segs_out:17332 segs_in:8034 data_segs_out:17330 send 19478871bps lastrcv:18437 pacing_rate 23376320bps delivery_rate 19103736bps delivered:17154 busy:18437ms unacked:161 retrans:0/16 rcv_space:14480 rcv_ssthresh:64088 notsent:1518952 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:04+00:00 ===
+timestamp_epoch=1795790464.870649103
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:19514 lastrcv:19291 lastack:19291 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1280032      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:314 rtt:112.665/0.046 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:188 ssthresh:154 bytes_sent:27558373 bytes_retrans:23168 bytes_acked:27262982 segs_out:19035 segs_in:8898 data_segs_out:19033 send 19329801bps lastrcv:19453 pacing_rate 23195728bps delivery_rate 19116696bps delivered:18830 busy:19453ms unacked:188 retrans:0/16 rcv_space:14480 rcv_ssthresh:64088 notsent:1007808 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:05+00:00 ===
+timestamp_epoch=1795790465.913153043
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:20557 lastrcv:20334 lastack:20334 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1766560      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:1396 rtt:481.112/86.835 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:203 ssthresh:154 bytes_sent:28396765 bytes_retrans:23168 bytes_acked:28079654 segs_out:19614 segs_in:9054 data_segs_out:19612 send 4887743bps lastsnd:1 lastrcv:20497 lastack:1 pacing_rate 5865288bps delivery_rate 3447040bps delivered:19394 busy:20497ms unacked:203 retrans:0/16 rcv_space:14480 rcv_ssthresh:64088 notsent:1472616 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:06+00:00 ===
+timestamp_epoch=1795790466.930750481
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:21573 lastrcv:21350 lastack:21350 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1746288      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:468 rtt:130.248/0.127 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:216 ssthresh:154 bytes_sent:30455821 bytes_retrans:23168 bytes_acked:30119886 segs_out:21036 segs_in:9760 data_segs_out:21034 send 19210614bps lastsnd:1 lastrcv:21513 lastack:1 pacing_rate 23052600bps delivery_rate 19068672bps delivered:20803 busy:21513ms unacked:216 retrans:0/16 rcv_space:14480 rcv_ssthresh:64088 notsent:1433520 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:07+00:00 ===
+timestamp_epoch=1795790467.946858320
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:22590 lastrcv:22367 lastack:22367 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1595696      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:306 rtt:98.104/0.224 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:164 ssthresh:151 bytes_sent:32813165 bytes_retrans:24616 bytes_acked:32551078 segs_out:22664 segs_in:10637 data_segs_out:22662 send 19364919bps lastsnd:1 lastrcv:22530 lastack:1 pacing_rate 23237840bps delivery_rate 19115896bps delivered:22482 busy:22530ms unacked:164 retrans:0/17 rcv_space:14480 rcv_ssthresh:64088 notsent:1358224 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:08+00:00 ===
+timestamp_epoch=1795790468.977992699
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:23623 lastrcv:23400 lastack:23400 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1614520      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:684 rtt:240.057/108.41 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:175 ssthresh:151 bytes_sent:34763621 bytes_retrans:24616 bytes_acked:34487054 segs_out:24012 segs_in:11308 data_segs_out:24009 send 8444661bps lastrcv:23562 pacing_rate 10133576bps delivery_rate 6084232bps delivered:23819 busy:23562ms unacked:174 retrans:0/17 rcv_space:14480 rcv_ssthresh:64088 notsent:1362568 minrtt:20.238 snd_wnd:2850816
+
+=== 2026-11-27T14:41:09+00:00 ===
+timestamp_epoch=1795790469.998881320
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:24642 lastrcv:24419 lastack:24419 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1369808      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:601 rtt:297.311/26.212 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:182 ssthresh:151 bytes_sent:35736677 bytes_retrans:24616 bytes_acked:35448526 segs_out:24684 segs_in:11384 data_segs_out:24681 send 7091187bps lastrcv:24581 pacing_rate 8509424bps delivery_rate 7434456bps delivered:24483 busy:24581ms unacked:182 retrans:0/17 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1106272 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:11+00:00 ===
+timestamp_epoch=1795790471.014362566
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:25657 lastrcv:25434 lastack:25434 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1549360      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:320 rtt:111.636/0.349 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:184 ssthresh:151 bytes_sent:38166421 bytes_retrans:24616 bytes_acked:37875374 segs_out:26362 segs_in:12252 data_segs_out:26359 send 19092909bps lastsnd:1 lastrcv:25597 lastack:1 pacing_rate 22911336bps delivery_rate 19111392bps delivered:26159 busy:25597ms unacked:184 retrans:0/17 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1282928 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:12+00:00 ===
+timestamp_epoch=1795790472.156872512
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:26801 lastrcv:26578 lastack:26578 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1618864      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:947 rtt:334.272/117.364 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:184 ssthresh:151 bytes_sent:40115429 bytes_retrans:24616 bytes_acked:39825830 segs_out:27708 segs_in:12860 data_segs_out:27705 send 6376412bps lastrcv:26740 pacing_rate 7651688bps delivery_rate 4940232bps delivered:27506 busy:26740ms unacked:183 retrans:0/17 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1353880 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:13+00:00 ===
+timestamp_epoch=1795790473.229866221
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:27874 lastrcv:27651 lastack:27651 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1629000      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:709 rtt:288.88/95.259 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:185 ssthresh:151 bytes_sent:42061541 bytes_retrans:24616 bytes_acked:41770494 segs_out:29052 segs_in:13478 data_segs_out:29049 send 7418444bps lastsnd:1 lastrcv:27813 lastack:1 pacing_rate 8902120bps delivery_rate 6047480bps delivered:28849 busy:27813ms unacked:184 retrans:0/17 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1362568 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:14+00:00 ===
+timestamp_epoch=1795790474.246423079
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:28889 lastrcv:28666 lastack:28666 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1508816      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:458 rtt:139.246/19.798 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:190 ssthresh:151 bytes_sent:42907173 bytes_retrans:24616 bytes_acked:42607438 segs_out:29636 segs_in:13575 data_segs_out:29633 send 15806271bps lastsnd:1 lastrcv:28829 lastack:1 pacing_rate 18967456bps delivery_rate 5838312bps delivered:29427 busy:28829ms unacked:190 retrans:0/17 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1233696 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:15+00:00 ===
+timestamp_epoch=1795790475.262151580
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:29906 lastrcv:29683 lastack:29683 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1684024      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:333 rtt:120.921/0.314 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:202 ssthresh:151 bytes_sent:45355741 bytes_retrans:24616 bytes_acked:45038630 segs_out:31327 segs_in:14437 data_segs_out:31324 send 19351213bps lastrcv:29845 pacing_rate 23221424bps delivery_rate 19129872bps delivered:31106 busy:29845ms unacked:202 retrans:0/17 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1391528 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:16+00:00 ===
+timestamp_epoch=1795790476.279058696
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:30922 lastrcv:30699 lastack:30699 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1377048      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:333 rtt:131.604/0.379 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:185 ssthresh:154 bytes_sent:47760869 bytes_retrans:27512 bytes_acked:47300406 segs_out:32988 segs_in:15293 data_segs_out:32985 send 16284004bps lastrcv:30861 pacing_rate 31476416bps delivery_rate 19051760bps delivered:32782 busy:30861ms unacked:299 retrans:2/19 lost:2 sacked:114 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:944096 minrtt:20.238 snd_wnd:2851712
+
+=== 2026-11-27T14:41:17+00:00 ===
+timestamp_epoch=1795790477.295008986
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:31938 lastrcv:31715 lastack:31715 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1517504      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:307 rtt:106.539/0.241 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:179 ssthresh:154 bytes_sent:50186269 bytes_retrans:30408 bytes_acked:49896670 segs_out:34663 segs_in:16149 data_segs_out:34660 send 19462694bps lastsnd:1 lastrcv:31878 lastack:1 pacing_rate 23355144bps delivery_rate 19120168bps delivered:34461 busy:31878ms unacked:179 retrans:0/21 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1258312 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:18+00:00 ===
+timestamp_epoch=1795790478.311676450
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:32950 lastrcv:32727 lastack:32727 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1707192      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:320 rtt:119.719/0.256 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:200 ssthresh:154 bytes_sent:52633389 bytes_retrans:30408 bytes_acked:52313382 segs_out:36353 segs_in:17016 data_segs_out:36350 send 19351983bps lastsnd:1 lastrcv:32889 lastack:1 pacing_rate 23222376bps delivery_rate 19141192bps delivered:36130 busy:32889ms unacked:200 retrans:0/21 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1417592 minrtt:20.238 snd_wnd:2851584
+
+=== 2026-11-27T14:41:19+00:00 ===
+timestamp_epoch=1795790479.411738028
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:34055 lastrcv:33832 lastack:33832 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1225008      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:1635 rtt:615.55/187.216 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:210 ssthresh:154 bytes_sent:53845365 bytes_retrans:30408 bytes_acked:53512326 segs_out:37190 segs_in:17363 data_segs_out:37187 send 3951978bps lastsnd:1 lastrcv:33995 pacing_rate 4742360bps delivery_rate 3268000bps delivered:36958 busy:33995ms unacked:209 retrans:0/21 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:922376 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:20+00:00 ===
+timestamp_epoch=1795790480.427736052
+Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                                                                                                                                                                                                              
+0      0            10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:236 rtt:35.626/21.738 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:186 bytes_acked:187 bytes_received:4 segs_out:9 segs_in:7 data_segs_out:3 data_segs_in:4 send 3251558bps lastsnd:35071 lastrcv:34848 lastack:34848 pacing_rate 6503064bps delivery_rate 834456bps delivered:4 app_limited busy:117ms rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+0      1233696      10.0.1.2:49942     10.0.3.2:5201
+	 cubic wscale:7,7 rto:439 rtt:92.692/0.09 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:155 ssthresh:152 bytes_sent:56172301 bytes_retrans:33304 bytes_acked:55914558 segs_out:38797 segs_in:18187 data_segs_out:38794 send 19370819bps lastsnd:1 lastrcv:35011 lastack:1 pacing_rate 23244952bps delivery_rate 19138008bps delivered:38617 busy:35011ms unacked:155 retrans:0/23 reordering:4 reord_seen:2 rcv_space:14480 rcv_ssthresh:64088 notsent:1009256 minrtt:20.238 snd_wnd:2853120
+
+=== 2026-11-27T14:41:21+00:00 ===
+timestamp_epoch=1795790481.508937197
+Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+0      337         10.0.1.2:49926     10.0.3.2:5201
+	 cubic wscale:7,7 rto:745 rtt:107.173/159.397 ato:40 mss:1448 pmtu:1500 rcvmss:536 advmss:1448 cwnd:10 bytes_sent:525 bytes_retrans:1 bytes_acked:188 bytes_received:5 segs_out:14 segs_in:9 data_segs_out:7 data_segs_in:5 send 1080869bps lastsnd:322 lastrcv:322 lastack:12 pacing_rate 2161736bps delivery_rate 834456bps delivered:6 app_limited busy:1046ms unacked:2 retrans:0/1 dsack_dups:1 rcv_space:14480 rcv_ssthresh:64088 minrtt:27.747 snd_wnd:65024
+

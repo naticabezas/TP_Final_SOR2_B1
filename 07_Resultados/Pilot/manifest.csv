@@ -1,0 +1,13 @@
+order,scenario,algorithm,repetition
+1,E1,cubic,01
+2,E0,cubic,01
+3,E0,reno,01
+4,E1,bbr,01
+5,E3,cubic,01
+6,E3,reno,01
+7,E2,cubic,01
+8,E2,reno,01
+9,E1,reno,01
+10,E3,bbr,01
+11,E2,bbr,01
+12,E0,bbr,01

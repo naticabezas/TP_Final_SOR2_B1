@@ -1,0 +1,26 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos comprimidos duplicados
+*.zip
+
+# Archivos temporales
+*.tmp
+*.swp
+*~
+~$*
+
+# Configuraciones locales
+.vscode/
+.idea/
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,207 @@
+=== Validación integral del escenario E3 ===
+2026-11-26T22:55:11+00:00
+
+=== Configuración de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 219557508 bytes 152820 pkt (dropped 62061, overlimits 53041 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms
+ Sent 219557508 bytes 152820 pkt (dropped 62061, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Configuración de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 54352 bytes 568 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Servidores iperf3 disponibles ===
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                          
+LISTEN 0      4096        10.0.3.2:5201      0.0.0.0:*    users:(("iperf3",pid=1876,fd=3))
+LISTEN 0      4096        10.0.3.2:5202      0.0.0.0:*    users:(("iperf3",pid=2446,fd=3))
+
+=== RTT efectivo - Sender A ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3815ms
+rtt min/avg/max/mdev = 50.142/50.293/50.558/0.117 ms
+
+=== RTT efectivo - Sender B ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3820ms
+rtt min/avg/max/mdev = 50.290/50.734/52.609/0.531 ms
+
+=== Estadísticas previas - 5M por emisor ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 219561512 bytes 152862 pkt (dropped 62061, overlimits 53041 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms
+ Sent 219561512 bytes 152862 pkt (dropped 62061, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Prueba simultánea: 5M por emisor ===
+2026-11-26T22:55:21+00:00
+
+=== Resultados Sender A ===
+Connecting to host 10.0.3.2, port 5201
+[  5] local 10.0.1.2 port 51180 connected to 10.0.3.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.00   sec   608 KBytes  4.98 Mbits/sec  445  
+[  5]   1.00-2.00   sec   612 KBytes  5.02 Mbits/sec  448  
+[  5]   2.00-3.00   sec   604 KBytes  4.95 Mbits/sec  442  
+[  5]   3.00-4.00   sec   617 KBytes  5.05 Mbits/sec  451  
+[  5]   4.00-5.01   sec   606 KBytes  4.93 Mbits/sec  443  
+[  5]   5.01-6.00   sec   615 KBytes  5.07 Mbits/sec  450  
+[  5]   6.00-7.00   sec   610 KBytes  5.00 Mbits/sec  446  
+[  5]   7.00-8.00   sec   611 KBytes  5.01 Mbits/sec  447  
+[  5]   8.00-9.00   sec   610 KBytes  4.99 Mbits/sec  446  
+[  5]   9.00-10.00  sec   608 KBytes  4.98 Mbits/sec  445  
+[  5]  10.00-11.00  sec   612 KBytes  5.03 Mbits/sec  448  
+[  5]  11.00-12.01  sec   610 KBytes  4.96 Mbits/sec  446  
+[  5]  12.01-13.00  sec   611 KBytes  5.04 Mbits/sec  447  
+[  5]  13.00-14.00  sec   610 KBytes  5.00 Mbits/sec  446  
+[  5]  14.00-15.01  sec   611 KBytes  4.94 Mbits/sec  447  
+[  5]  15.01-16.00  sec   610 KBytes  5.06 Mbits/sec  446  
+[  5]  16.00-17.01  sec   610 KBytes  4.97 Mbits/sec  446  
+[  5]  17.01-18.00  sec   607 KBytes  4.98 Mbits/sec  444  
+[  5]  18.00-19.00  sec   614 KBytes  5.04 Mbits/sec  449  
+[  5]  19.00-20.00  sec   611 KBytes  5.00 Mbits/sec  447  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.00  sec  11.9 MBytes  5.00 Mbits/sec  0.000 ms  0/8929 (0%)  sender
+[  5]   0.00-20.06  sec  11.9 MBytes  4.98 Mbits/sec  2.086 ms  0/8926 (0%)  receiver
+
+iperf Done.
+
+=== Resultados Sender B ===
+Connecting to host 10.0.3.2, port 5202
+[  5] local 10.0.2.2 port 57628 connected to 10.0.3.2 port 5202
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.00   sec   611 KBytes  5.01 Mbits/sec  447  
+[  5]   1.00-2.00   sec   610 KBytes  4.99 Mbits/sec  446  
+[  5]   2.00-3.01   sec   608 KBytes  4.95 Mbits/sec  445  
+[  5]   3.01-4.00   sec   612 KBytes  5.05 Mbits/sec  448  
+[  5]   4.00-5.01   sec   608 KBytes  4.93 Mbits/sec  446  
+[  5]   5.01-6.00   sec   611 KBytes  5.05 Mbits/sec  447  
+[  5]   6.00-7.00   sec   611 KBytes  5.02 Mbits/sec  446  
+[  5]   7.00-8.00   sec   611 KBytes  5.01 Mbits/sec  447  
+[  5]   8.00-9.00   sec   599 KBytes  4.89 Mbits/sec  439  
+[  5]   9.00-10.00  sec   621 KBytes  5.10 Mbits/sec  453  
+[  5]  10.00-11.00  sec   611 KBytes  5.01 Mbits/sec  447  
+[  5]  11.00-12.00  sec   610 KBytes  5.00 Mbits/sec  446  
+[  5]  12.00-13.00  sec   604 KBytes  4.93 Mbits/sec  442  
+[  5]  13.00-14.00  sec   617 KBytes  5.07 Mbits/sec  451  
+[  5]  14.00-15.00  sec   611 KBytes  4.99 Mbits/sec  447  
+[  5]  15.00-16.00  sec   600 KBytes  4.93 Mbits/sec  439  
+[  5]  16.00-17.00  sec   621 KBytes  5.09 Mbits/sec  454  
+[  5]  17.00-18.01  sec   610 KBytes  4.95 Mbits/sec  446  
+[  5]  18.01-19.00  sec   610 KBytes  5.05 Mbits/sec  446  
+[  5]  19.00-20.00  sec   611 KBytes  5.00 Mbits/sec  447  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.00  sec  11.9 MBytes  5.00 Mbits/sec  0.000 ms  0/8929 (0%)  sender
+[  5]   0.00-20.06  sec  11.9 MBytes  4.99 Mbits/sec  1.986 ms  0/8929 (0%)  receiver
+
+iperf Done.
+
+=== Estadísticas posteriores ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 245316079 bytes 170756 pkt (dropped 62061, overlimits 53145 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms
+ Sent 245316079 bytes 170756 pkt (dropped 62061, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 60911 bytes 639 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Estadísticas previas - 15M por emisor ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 245316079 bytes 170756 pkt (dropped 62061, overlimits 53145 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms
+ Sent 245316079 bytes 170756 pkt (dropped 62061, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Prueba simultánea: 15M por emisor ===
+2026-11-26T22:55:43+00:00
+
+=== Resultados Sender A ===
+Connecting to host 10.0.3.2, port 5201
+[  5] local 10.0.1.2 port 39934 connected to 10.0.3.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.00   sec  1.79 MBytes  15.0 Mbits/sec  1339  
+[  5]   1.00-2.00   sec  1.79 MBytes  15.0 Mbits/sec  1339  
+[  5]   2.00-3.00   sec  1.79 MBytes  15.0 Mbits/sec  1340  
+[  5]   3.00-4.00   sec  1.79 MBytes  15.0 Mbits/sec  1338  
+[  5]   4.00-5.00   sec  1.79 MBytes  15.0 Mbits/sec  1340  
+[  5]   5.00-6.00   sec  1.78 MBytes  15.0 Mbits/sec  1335  
+[  5]   6.00-7.00   sec  1.79 MBytes  15.0 Mbits/sec  1343  
+[  5]   7.00-8.01   sec  1.78 MBytes  14.9 Mbits/sec  1337  
+[  5]   8.01-9.01   sec  1.79 MBytes  14.9 Mbits/sec  1336  
+[  5]   9.01-10.01  sec  1.80 MBytes  15.0 Mbits/sec  1345  
+[  5]  10.01-11.00  sec  1.74 MBytes  14.8 Mbits/sec  1303  
+[  5]  11.00-12.00  sec  1.81 MBytes  15.2 Mbits/sec  1358  
+[  5]  12.00-13.00  sec  1.81 MBytes  15.2 Mbits/sec  1358  
+[  5]  13.00-14.00  sec  1.77 MBytes  14.8 Mbits/sec  1327  
+[  5]  14.00-15.01  sec  1.80 MBytes  15.0 Mbits/sec  1345  
+[  5]  15.01-16.00  sec  1.78 MBytes  15.0 Mbits/sec  1330  
+[  5]  16.00-17.01  sec  1.79 MBytes  15.0 Mbits/sec  1342  
+[  5]  17.01-18.01  sec  1.80 MBytes  15.0 Mbits/sec  1350  
+[  5]  18.01-19.01  sec  1.79 MBytes  15.0 Mbits/sec  1339  
+[  5]  19.01-20.02  sec  1.79 MBytes  15.0 Mbits/sec  1341  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.02  sec  35.8 MBytes  15.0 Mbits/sec  0.000 ms  0/26785 (0%)  sender
+[  5]   0.00-20.15  sec  20.0 MBytes  8.33 Mbits/sec  1.915 ms  11798/26785 (44%)  receiver
+
+iperf Done.
+
+=== Resultados Sender B ===
+Connecting to host 10.0.3.2, port 5202
+[  5] local 10.0.2.2 port 36028 connected to 10.0.3.2 port 5202
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.01   sec  1.78 MBytes  14.8 Mbits/sec  1332  
+[  5]   1.01-2.01   sec  1.79 MBytes  14.9 Mbits/sec  1339  
+[  5]   2.01-3.00   sec  1.80 MBytes  15.2 Mbits/sec  1346  
+[  5]   3.00-4.01   sec  1.79 MBytes  14.8 Mbits/sec  1339  
+[  5]   4.01-5.01   sec  1.79 MBytes  15.1 Mbits/sec  1339  
+[  5]   5.01-6.00   sec  1.79 MBytes  15.1 Mbits/sec  1339  
+[  5]   6.00-7.01   sec  1.78 MBytes  14.9 Mbits/sec  1336  
+[  5]   7.01-8.00   sec  1.79 MBytes  15.1 Mbits/sec  1344  
+[  5]   8.00-9.00   sec  1.77 MBytes  14.8 Mbits/sec  1323  
+[  5]   9.00-10.01  sec  1.79 MBytes  15.0 Mbits/sec  1343  
+[  5]  10.01-11.02  sec  1.80 MBytes  15.0 Mbits/sec  1350  
+[  5]  11.02-12.01  sec  1.79 MBytes  15.0 Mbits/sec  1338  
+[  5]  12.01-13.01  sec  1.79 MBytes  15.0 Mbits/sec  1341  
+[  5]  13.01-14.00  sec  1.79 MBytes  15.2 Mbits/sec  1340  
+[  5]  14.00-15.00  sec  1.79 MBytes  15.0 Mbits/sec  1340  
+[  5]  15.00-16.01  sec  1.78 MBytes  14.8 Mbits/sec  1336  
+[  5]  16.01-17.00  sec  1.79 MBytes  15.2 Mbits/sec  1342  
+[  5]  17.00-18.00  sec  1.77 MBytes  14.8 Mbits/sec  1327  
+[  5]  18.00-19.00  sec  1.79 MBytes  15.0 Mbits/sec  1341  
+[  5]  19.00-20.01  sec  1.79 MBytes  14.9 Mbits/sec  1338  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.01  sec  35.7 MBytes  15.0 Mbits/sec  0.000 ms  0/26773 (0%)  sender
+[  5]   0.00-20.14  sec  23.8 MBytes  9.91 Mbits/sec  2.311 ms  8947/26772 (33%)  receiver
+
+iperf Done.
+
+=== Estadísticas posteriores ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 292634316 bytes 203604 pkt (dropped 82807, overlimits 63804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms
+ Sent 292634316 bytes 203604 pkt (dropped 82807, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 63409 bytes 667 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Validación de E3 finalizada ===

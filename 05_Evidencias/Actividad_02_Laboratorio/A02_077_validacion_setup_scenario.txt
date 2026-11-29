@@ -1,0 +1,215 @@
+=== Validación de setup_scenario.sh ===
+2026-11-26T23:11:36+00:00
+
+========================================
+Validación del escenario E0
+========================================
+=== Configuración del escenario E0 ===
+[1/4] Verificando infraestructura...
+[2/4] Configurando retardo y pérdida de ida...
+[3/4] Configurando retardo de vuelta...
+[4/4] Verificando configuración final...
+
+=== Parámetros del escenario ===
+Escenario: E0
+RTT objetivo: 20ms
+Retardo de ida: 10ms
+Retardo de vuelta: 10ms
+Pérdida artificial de ida: 0%
+Pérdida artificial de vuelta: 0%
+Tráfico competidor requerido: No
+
+=== Disciplina de cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 292634386 bytes 203605 pkt (dropped 82807, overlimits 63804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 10ms
+ Sent 292634386 bytes 203605 pkt (dropped 82807, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Disciplina de cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 10ms
+ Sent 63409 bytes 667 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Escenario E0 configurado correctamente ===
+
+=== Verificación del RTT ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3819ms
+rtt min/avg/max/mdev = 20.385/21.181/24.396/1.132 ms
+
+========================================
+Validación del escenario E1
+========================================
+=== Configuración del escenario E1 ===
+[1/4] Verificando infraestructura...
+[2/4] Configurando retardo y pérdida de ida...
+[3/4] Configurando retardo de vuelta...
+[4/4] Verificando configuración final...
+
+=== Parámetros del escenario ===
+Escenario: E1
+RTT objetivo: 100ms
+Retardo de ida: 50ms
+Retardo de vuelta: 50ms
+Pérdida artificial de ida: 0%
+Pérdida artificial de vuelta: 0%
+Tráfico competidor requerido: No
+
+=== Disciplina de cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 292636346 bytes 203625 pkt (dropped 82807, overlimits 63804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 50ms
+ Sent 292636346 bytes 203625 pkt (dropped 82807, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Disciplina de cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 50ms
+ Sent 65369 bytes 687 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Escenario E1 configurado correctamente ===
+
+=== Verificación del RTT ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3817ms
+rtt min/avg/max/mdev = 100.412/100.793/101.484/0.317 ms
+
+========================================
+Validación del escenario E2
+========================================
+=== Configuración del escenario E2 ===
+[1/4] Verificando infraestructura...
+[2/4] Configurando retardo y pérdida de ida...
+[3/4] Configurando retardo de vuelta...
+[4/4] Verificando configuración final...
+
+=== Parámetros del escenario ===
+Escenario: E2
+RTT objetivo: 50ms
+Retardo de ida: 25ms
+Retardo de vuelta: 25ms
+Pérdida artificial de ida: 1%
+Pérdida artificial de vuelta: 0%
+Tráfico competidor requerido: No
+
+=== Disciplina de cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 292638390 bytes 203647 pkt (dropped 82807, overlimits 63804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms loss 1%
+ Sent 292638390 bytes 203647 pkt (dropped 82807, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Disciplina de cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 67413 bytes 709 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Escenario E2 configurado correctamente ===
+
+=== Verificación del RTT ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3824ms
+rtt min/avg/max/mdev = 50.158/50.605/51.144/0.241 ms
+
+========================================
+Validación del escenario E3
+========================================
+=== Configuración del escenario E3 ===
+[1/4] Verificando infraestructura...
+[2/4] Configurando retardo y pérdida de ida...
+[3/4] Configurando retardo de vuelta...
+[4/4] Verificando configuración final...
+
+=== Parámetros del escenario ===
+Escenario: E3
+RTT objetivo: 50ms
+Retardo de ida: 25ms
+Retardo de vuelta: 25ms
+Pérdida artificial de ida: 0%
+Pérdida artificial de vuelta: 0%
+Tráfico competidor requerido: TCP CUBIC
+
+=== Disciplina de cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 292640350 bytes 203667 pkt (dropped 82807, overlimits 63804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 25ms
+ Sent 292640350 bytes 203667 pkt (dropped 82807, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Disciplina de cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 25ms
+ Sent 69373 bytes 729 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Escenario E3 configurado correctamente ===
+
+=== Verificación del RTT ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3815ms
+rtt min/avg/max/mdev = 50.336/50.678/51.663/0.301 ms
+
+=== Verificación del cambio de E3 a E0 ===
+=== Configuración del escenario E0 ===
+[1/4] Verificando infraestructura...
+[2/4] Configurando retardo y pérdida de ida...
+[3/4] Configurando retardo de vuelta...
+[4/4] Verificando configuración final...
+
+=== Parámetros del escenario ===
+Escenario: E0
+RTT objetivo: 20ms
+Retardo de ida: 10ms
+Retardo de vuelta: 10ms
+Pérdida artificial de ida: 0%
+Pérdida artificial de vuelta: 0%
+Tráfico competidor requerido: No
+
+=== Disciplina de cola de ida ===
+qdisc htb 1: root refcnt 3 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000
+ Sent 292642310 bytes 203687 pkt (dropped 82807, overlimits 63804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 10: parent 1:10 limit 200 delay 10ms
+ Sent 292642310 bytes 203687 pkt (dropped 82807, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Clase HTB ===
+class htb 1:10 root leaf 10: prio 0 quantum 1514 rate 20Mbit ceil 20Mbit linklayer ethernet burst 32Kb/1 mpu 0b cburst 32Kb/1 mpu 0b level 0 
+
+=== Disciplina de cola de vuelta ===
+qdisc netem 20: root refcnt 3 limit 200 delay 10ms
+ Sent 71333 bytes 749 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== Escenario E0 configurado correctamente ===
+PING 10.0.3.2 (10.0.3.2) 56(84) bytes of data.
+
+--- 10.0.3.2 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 3818ms
+rtt min/avg/max/mdev = 20.180/20.557/21.031/0.202 ms
+
+=== Validación del script finalizada ===

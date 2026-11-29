@@ -1,0 +1,190 @@
+=== Validación de la matriz experimental definitiva ===
+2026-11-27T16:12:29+00:00
+6.8.0-151-generic
+
+=== Script experimental ===
+dcccf17d164714048a2179b878dc1e90b133a974b42b6a90a053668d621c4c5f  /home/labuser/tcp-lab/scripts/bash/run_experiments.sh
+
+=== Manifiesto experimental ===
+order,scenario,algorithm,repetition
+1,E2,bbr,05
+2,E0,bbr,04
+3,E3,bbr,09
+4,E2,reno,06
+5,E2,reno,01
+6,E3,reno,01
+7,E1,bbr,03
+8,E2,cubic,08
+9,E0,cubic,08
+10,E1,cubic,04
+11,E1,cubic,08
+12,E0,bbr,01
+13,E0,bbr,10
+14,E3,bbr,06
+15,E2,cubic,03
+16,E0,reno,01
+17,E1,bbr,04
+18,E2,cubic,07
+19,E3,cubic,06
+20,E2,cubic,10
+21,E2,reno,10
+22,E3,bbr,10
+23,E0,reno,10
+24,E0,cubic,05
+25,E3,bbr,02
+26,E0,cubic,03
+27,E3,reno,06
+28,E1,reno,10
+29,E2,reno,07
+30,E0,bbr,05
+31,E3,bbr,05
+32,E1,bbr,10
+33,E3,cubic,09
+34,E1,reno,05
+35,E3,reno,04
+36,E3,cubic,07
+37,E0,reno,04
+38,E2,cubic,02
+39,E1,reno,02
+40,E1,bbr,02
+41,E0,bbr,03
+42,E3,reno,07
+43,E1,bbr,09
+44,E1,reno,08
+45,E0,reno,09
+46,E2,bbr,03
+47,E1,cubic,09
+48,E1,cubic,10
+49,E1,bbr,08
+50,E1,cubic,03
+51,E0,reno,05
+52,E3,reno,03
+53,E0,cubic,09
+54,E3,bbr,08
+55,E2,cubic,05
+56,E3,cubic,02
+57,E3,cubic,03
+58,E0,cubic,04
+59,E1,reno,04
+60,E3,reno,05
+61,E1,reno,01
+62,E2,reno,09
+63,E3,cubic,08
+64,E2,reno,02
+65,E1,cubic,06
+66,E3,bbr,04
+67,E2,reno,08
+68,E2,reno,04
+69,E0,bbr,07
+70,E2,reno,03
+71,E3,reno,10
+72,E3,cubic,05
+73,E3,cubic,04
+74,E3,reno,08
+75,E1,cubic,05
+76,E0,bbr,06
+77,E2,bbr,04
+78,E1,cubic,01
+79,E0,reno,03
+80,E1,bbr,01
+81,E0,reno,02
+82,E1,cubic,02
+83,E0,cubic,07
+84,E2,cubic,01
+85,E0,cubic,02
+86,E0,cubic,01
+87,E2,bbr,06
+88,E1,reno,03
+89,E2,bbr,08
+90,E3,bbr,01
+91,E0,reno,08
+92,E3,cubic,01
+93,E3,reno,09
+94,E0,reno,07
+95,E0,bbr,02
+96,E0,bbr,08
+97,E0,cubic,10
+98,E2,bbr,09
+99,E2,bbr,02
+100,E0,bbr,09
+101,E3,reno,02
+102,E1,reno,09
+103,E0,cubic,06
+104,E1,bbr,05
+105,E2,bbr,10
+106,E0,reno,06
+107,E2,bbr,01
+108,E1,bbr,06
+109,E3,bbr,03
+110,E2,bbr,07
+111,E1,reno,07
+112,E3,bbr,07
+113,E1,bbr,07
+114,E2,cubic,04
+115,E2,cubic,06
+116,E2,cubic,09
+117,E2,reno,05
+118,E1,reno,06
+119,E1,cubic,07
+120,E3,cubic,10
+
+=== Cantidad de ejecuciones por combinación ===
+E0 - reno  : 10 ejecuciones
+E0 - cubic : 10 ejecuciones
+E0 - bbr   : 10 ejecuciones
+E1 - reno  : 10 ejecuciones
+E1 - cubic : 10 ejecuciones
+E1 - bbr   : 10 ejecuciones
+E2 - reno  : 10 ejecuciones
+E2 - cubic : 10 ejecuciones
+E2 - bbr   : 10 ejecuciones
+E3 - reno  : 10 ejecuciones
+E3 - cubic : 10 ejecuciones
+E3 - bbr   : 10 ejecuciones
+
+=== Archivos experimentales generados ===
+metadata.txt              120
+scenario_config.txt       120
+iperf_main.json           120
+tcp_main.txt              120
+iperf_competitor.json     30
+tcp_competitor.txt        30
+qdisc_before.txt          120
+qdisc_after.txt           120
+completed.ok              120
+
+=== Resumen de la sesión experimental ===
+Goodput: 1.360 Mbps | Retransmisiones: 35
+[2026-11-27T14:48:59+00:00] Ejecución completada y validada.
+[2026-11-27T14:49:04+00:00] [115/120] E2 - cubic - rep_06
+Goodput: 1.394 Mbps | Retransmisiones: 38
+[2026-11-27T14:49:41+00:00] Ejecución completada y validada.
+[2026-11-27T14:49:46+00:00] [116/120] E2 - cubic - rep_09
+Goodput: 1.639 Mbps | Retransmisiones: 45
+[2026-11-27T14:50:22+00:00] Ejecución completada y validada.
+[2026-11-27T14:50:27+00:00] [117/120] E2 - reno - rep_05
+Goodput: 1.674 Mbps | Retransmisiones: 42
+[2026-11-27T14:51:03+00:00] Ejecución completada y validada.
+[2026-11-27T14:51:08+00:00] [118/120] E1 - reno - rep_06
+Goodput: 13.644 Mbps | Retransmisiones: 14
+[2026-11-27T14:51:45+00:00] Ejecución completada y validada.
+[2026-11-27T14:51:50+00:00] [119/120] E1 - cubic - rep_07
+Goodput: 9.916 Mbps | Retransmisiones: 87
+[2026-11-27T14:52:27+00:00] Ejecución completada y validada.
+[2026-11-27T14:52:32+00:00] [120/120] E3 - cubic - rep_10
+Goodput: 9.060 Mbps | Retransmisiones: 24
+[2026-11-27T14:53:10+00:00] Ejecución completada y validada.
+[2026-11-27T14:53:15+00:00] === Resumen de la sesión ===
+[2026-11-27T14:53:15+00:00] Ejecuciones nuevas: 120
+[2026-11-27T14:53:15+00:00] Ejecuciones anteriores conservadas: 0
+[2026-11-27T14:53:15+00:00] Ejecuciones completas recorridas: 120/120
+[2026-11-27T14:53:15+00:00] === Sesión experimental finalizada ===
+
+=== Estado de los servidores ===
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+
+=== Espacio ocupado ===
+15M	/home/labuser/tcp-lab/results/raw
+1.6M	/home/labuser/tcp-lab/results/pilot
+
+=== Validación finalizada correctamente ===

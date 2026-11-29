@@ -1,0 +1,19 @@
+Connecting to host 10.0.3.2, port 5201
+[  5] local 10.0.1.2 port 50785 connected to 10.0.3.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.02   sec  3.57 MBytes  29.5 Mbits/sec  2677  
+[  5]   1.02-2.01   sec  3.56 MBytes  30.0 Mbits/sec  2666  
+[  5]   2.01-3.01   sec  3.56 MBytes  30.0 Mbits/sec  2668  
+[  5]   3.01-4.00   sec  3.60 MBytes  30.4 Mbits/sec  2700  
+[  5]   4.00-5.00   sec  3.58 MBytes  30.0 Mbits/sec  2678  
+[  5]   5.00-6.00   sec  3.56 MBytes  29.9 Mbits/sec  2669  
+[  5]   6.00-7.01   sec  3.55 MBytes  29.7 Mbits/sec  2659  
+[  5]   7.01-8.01   sec  3.61 MBytes  30.2 Mbits/sec  2704  
+[  5]   8.01-9.01   sec  3.58 MBytes  29.8 Mbits/sec  2680  
+[  5]   9.01-10.00  sec  3.54 MBytes  30.0 Mbits/sec  2647  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-10.00  sec  35.7 MBytes  29.9 Mbits/sec  0.000 ms  0/26748 (0%)  sender
+[  5]   0.00-10.10  sec  21.4 MBytes  17.8 Mbits/sec  1.738 ms  10721/26748 (40%)  receiver
+
+iperf Done.

@@ -1,0 +1,29 @@
+Connecting to host 10.0.3.2, port 5201
+[  5] local 10.0.1.2 port 38957 connected to 10.0.3.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.01   sec  3.56 MBytes  29.7 Mbits/sec  2664  
+[  5]   1.01-2.01   sec  3.58 MBytes  29.9 Mbits/sec  2679  
+[  5]   2.01-3.00   sec  3.55 MBytes  30.0 Mbits/sec  2656  
+[  5]   3.00-4.01   sec  3.61 MBytes  30.0 Mbits/sec  2707  
+[  5]   4.01-5.01   sec  3.55 MBytes  30.0 Mbits/sec  2662  
+[  5]   5.01-6.00   sec  3.60 MBytes  30.3 Mbits/sec  2697  
+[  5]   6.00-7.01   sec  3.58 MBytes  29.7 Mbits/sec  2683  
+[  5]   7.01-8.01   sec  3.54 MBytes  30.0 Mbits/sec  2653  
+[  5]   8.01-9.00   sec  3.61 MBytes  30.4 Mbits/sec  2701  
+[  5]   9.00-10.01  sec  3.57 MBytes  29.6 Mbits/sec  2672  
+[  5]  10.01-11.01  sec  3.58 MBytes  30.0 Mbits/sec  2684  
+[  5]  11.01-12.01  sec  3.54 MBytes  29.9 Mbits/sec  2652  
+[  5]  12.01-13.01  sec  3.61 MBytes  30.1 Mbits/sec  2702  
+[  5]  13.01-14.00  sec  3.58 MBytes  30.4 Mbits/sec  2685  
+[  5]  14.00-15.00  sec  3.54 MBytes  29.6 Mbits/sec  2652  
+[  5]  15.00-16.01  sec  3.58 MBytes  30.0 Mbits/sec  2681  
+[  5]  16.01-17.01  sec  3.58 MBytes  30.0 Mbits/sec  2678  
+[  5]  17.01-18.00  sec  3.61 MBytes  30.5 Mbits/sec  2704  
+[  5]  18.00-19.00  sec  3.58 MBytes  30.0 Mbits/sec  2679  
+[  5]  19.00-20.00  sec  3.58 MBytes  29.9 Mbits/sec  2679  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.00  sec  71.5 MBytes  30.0 Mbits/sec  0.000 ms  0/53570 (0%)  sender
+[  5]   0.00-20.61  sec  12.9 MBytes  5.26 Mbits/sec  1.981 ms  43888/53569 (82%)  receiver
+
+iperf Done.

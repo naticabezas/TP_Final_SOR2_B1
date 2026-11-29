@@ -1,0 +1,235 @@
+=== Procesamiento de resultados experimentales ===
+2026-11-27T19:48:52-03:00
+
+=== Entorno de análisis ===
+Python 3.13.5
+No broken requirements found.
+
+=== Dependencias ===
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.1
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6
+
+=== Integridad del script ===
+67112eb02c0368649e5b165add8990c9f01a3b3e9175d48dea37a0cfe459a408  analyze_results.py
+
+=== Validación de sintaxis ===
+
+=== Procesamiento de la matriz definitiva ===
+[1/120] E2 bbr rep_05: 0.384 Mbps
+[2/120] E0 bbr rep_04: 0.349 Mbps
+[3/120] E3 bbr rep_09: 1.006 Mbps
+[4/120] E2 reno rep_06: 1.812 Mbps
+[5/120] E2 reno rep_01: 1.563 Mbps
+[6/120] E3 reno rep_01: 7.592 Mbps
+[7/120] E1 bbr rep_03: 0.347 Mbps
+[8/120] E2 cubic rep_08: 1.569 Mbps
+[9/120] E0 cubic rep_08: 15.600 Mbps
+[10/120] E1 cubic rep_04: 12.028 Mbps
+[11/120] E1 cubic rep_08: 13.055 Mbps
+[12/120] E0 bbr rep_01: 3.201 Mbps
+[13/120] E0 bbr rep_10: 2.847 Mbps
+[14/120] E3 bbr rep_06: 1.689 Mbps
+[15/120] E2 cubic rep_03: 1.221 Mbps
+[16/120] E0 reno rep_01: 13.768 Mbps
+[17/120] E1 bbr rep_04: 3.992 Mbps
+[18/120] E2 cubic rep_07: 1.675 Mbps
+[19/120] E3 cubic rep_06: 6.642 Mbps
+[20/120] E2 cubic rep_10: 1.744 Mbps
+[21/120] E2 reno rep_10: 1.395 Mbps
+[22/120] E3 bbr rep_10: 3.172 Mbps
+[23/120] E0 reno rep_10: 14.592 Mbps
+[24/120] E0 cubic rep_05: 11.491 Mbps
+[25/120] E3 bbr rep_02: 1.563 Mbps
+[26/120] E0 cubic rep_03: 15.254 Mbps
+[27/120] E3 reno rep_06: 5.293 Mbps
+[28/120] E1 reno rep_10: 12.899 Mbps
+[29/120] E2 reno rep_07: 1.600 Mbps
+[30/120] E0 bbr rep_05: 0.243 Mbps
+[31/120] E3 bbr rep_05: 3.722 Mbps
+[32/120] E1 bbr rep_10: 0.244 Mbps
+[33/120] E3 cubic rep_09: 6.100 Mbps
+[34/120] E1 reno rep_05: 10.500 Mbps
+[35/120] E3 reno rep_04: 8.099 Mbps
+[36/120] E3 cubic rep_07: 5.940 Mbps
+[37/120] E0 reno rep_04: 16.405 Mbps
+[38/120] E2 cubic rep_02: 1.534 Mbps
+[39/120] E1 reno rep_02: 12.473 Mbps
+[40/120] E1 bbr rep_02: 0.209 Mbps
+[41/120] E0 bbr rep_03: 0.348 Mbps
+[42/120] E3 reno rep_07: 8.709 Mbps
+[43/120] E1 bbr rep_09: 0.243 Mbps
+[44/120] E1 reno rep_08: 13.669 Mbps
+[45/120] E0 reno rep_09: 16.918 Mbps
+[46/120] E2 bbr rep_03: 0.241 Mbps
+[47/120] E1 cubic rep_09: 8.674 Mbps
+[48/120] E1 cubic rep_10: 15.186 Mbps
+[49/120] E1 bbr rep_08: 0.174 Mbps
+[50/120] E1 cubic rep_03: 10.759 Mbps
+[51/120] E0 reno rep_05: 12.557 Mbps
+[52/120] E3 reno rep_03: 5.427 Mbps
+[53/120] E0 cubic rep_09: 14.064 Mbps
+[54/120] E3 bbr rep_08: 1.485 Mbps
+[55/120] E2 cubic rep_05: 1.186 Mbps
+[56/120] E3 cubic rep_02: 6.853 Mbps
+[57/120] E3 cubic rep_03: 7.463 Mbps
+[58/120] E0 cubic rep_04: 15.790 Mbps
+[59/120] E1 reno rep_04: 16.876 Mbps
+[60/120] E3 reno rep_05: 6.146 Mbps
+[61/120] E1 reno rep_01: 15.883 Mbps
+[62/120] E2 reno rep_09: 1.255 Mbps
+[63/120] E3 cubic rep_08: 8.268 Mbps
+[64/120] E2 reno rep_02: 1.391 Mbps
+[65/120] E1 cubic rep_06: 12.987 Mbps
+[66/120] E3 bbr rep_04: 0.870 Mbps
+[67/120] E2 reno rep_08: 1.527 Mbps
+[68/120] E2 reno rep_04: 1.589 Mbps
+[69/120] E0 bbr rep_07: 0.419 Mbps
+[70/120] E2 reno rep_03: 1.742 Mbps
+[71/120] E3 reno rep_10: 6.628 Mbps
+[72/120] E3 cubic rep_05: 7.965 Mbps
+[73/120] E3 cubic rep_04: 7.944 Mbps
+[74/120] E3 reno rep_08: 6.258 Mbps
+[75/120] E1 cubic rep_05: 14.286 Mbps
+[76/120] E0 bbr rep_06: 2.269 Mbps
+[77/120] E2 bbr rep_04: 9.006 Mbps
+[78/120] E1 cubic rep_01: 10.451 Mbps
+[79/120] E0 reno rep_03: 14.331 Mbps
+[80/120] E1 bbr rep_01: 0.242 Mbps
+[81/120] E0 reno rep_02: 15.254 Mbps
+[82/120] E1 cubic rep_02: 17.157 Mbps
+[83/120] E0 cubic rep_07: 14.612 Mbps
+[84/120] E2 cubic rep_01: 1.778 Mbps
+[85/120] E0 cubic rep_02: 17.727 Mbps
+[86/120] E0 cubic rep_01: 15.546 Mbps
+[87/120] E2 bbr rep_06: 0.209 Mbps
+[88/120] E1 reno rep_03: 13.985 Mbps
+[89/120] E2 bbr rep_08: 0.523 Mbps
+[90/120] E3 bbr rep_01: 4.100 Mbps
+[91/120] E0 reno rep_08: 16.430 Mbps
+[92/120] E3 cubic rep_01: 7.335 Mbps
+[93/120] E3 reno rep_09: 5.355 Mbps
+[94/120] E0 reno rep_07: 17.151 Mbps
+[95/120] E0 bbr rep_02: 0.558 Mbps
+[96/120] E0 bbr rep_08: 1.082 Mbps
+[97/120] E0 cubic rep_10: 17.689 Mbps
+[98/120] E2 bbr rep_09: 0.175 Mbps
+[99/120] E2 bbr rep_02: 0.348 Mbps
+[100/120] E0 bbr rep_09: 1.047 Mbps
+[101/120] E3 reno rep_02: 6.383 Mbps
+[102/120] E1 reno rep_09: 9.634 Mbps
+[103/120] E0 cubic rep_06: 13.189 Mbps
+[104/120] E1 bbr rep_05: 1.426 Mbps
+[105/120] E2 bbr rep_10: 0.210 Mbps
+[106/120] E0 reno rep_06: 14.056 Mbps
+[107/120] E2 bbr rep_01: 3.022 Mbps
+[108/120] E1 bbr rep_06: 14.356 Mbps
+[109/120] E3 bbr rep_03: 6.050 Mbps
+[110/120] E2 bbr rep_07: 0.243 Mbps
+[111/120] E1 reno rep_07: 10.028 Mbps
+[112/120] E3 bbr rep_07: 2.368 Mbps
+[113/120] E1 bbr rep_07: 0.279 Mbps
+[114/120] E2 cubic rep_04: 1.360 Mbps
+[115/120] E2 cubic rep_06: 1.394 Mbps
+[116/120] E2 cubic rep_09: 1.639 Mbps
+[117/120] E2 reno rep_05: 1.674 Mbps
+[118/120] E1 reno rep_06: 13.644 Mbps
+[119/120] E1 cubic rep_07: 9.916 Mbps
+[120/120] E3 cubic rep_10: 9.060 Mbps
+
+=== Resumen ===
+Ejecuciones: 120 | Competencia: 30 | Intervalos: 4500 | Muestras ss: 5100
+scenario algorithm          metric  n    mean  median     sd  minimum  maximum  cv_pct  ci95_low  ci95_high
+      E2       bbr    goodput_mbps 10   1.436   0.295  2.797    0.175    9.006 194.773    -0.565      3.437
+      E2       bbr retransmissions 10  37.100   8.000 72.710    3.000  228.000 195.984   -14.914     89.114
+      E2       bbr          rtt_ms 10 161.279 176.591 41.982   74.571  195.637  26.031   131.247    191.311
+      E0       bbr    goodput_mbps 10   1.236   0.803  1.119    0.243    3.201  90.508     0.436      2.037
+      E0       bbr retransmissions 10   0.000   0.000  0.000    0.000    0.000     NaN     0.000      0.000
+      E0       bbr          rtt_ms 10 113.342 120.565 38.081   55.201  163.561  33.598    86.101    140.584
+      E3       bbr    goodput_mbps 10   2.602   2.029  1.649    0.870    6.050  63.367     1.423      3.782
+      E3       bbr retransmissions 10  12.700   7.000 12.824    0.000   35.000 100.977     3.526     21.874
+      E3       bbr          rtt_ms 10 207.038 203.797 43.486  137.328  292.590  21.004   175.930    238.146
+      E2      reno    goodput_mbps 10   1.555   1.576  0.171    1.255    1.812  10.966     1.433      1.677
+      E2      reno retransmissions 10  39.400  39.500  5.562   32.000   50.000  14.116    35.421     43.379
+      E2      reno          rtt_ms 10 104.512 106.638 13.749   82.529  127.102  13.156    94.676    114.347
+      E3      reno    goodput_mbps 10   6.589   6.320  1.187    5.293    8.709  18.015     5.740      7.438
+      E3      reno retransmissions 10  15.500  12.500  8.475    7.000   31.000  54.680     9.437     21.563
+      E3      reno          rtt_ms 10 175.035 180.284 26.859  130.654  203.337  15.345   155.821    194.248
+      E1       bbr    goodput_mbps 10   2.151   0.261  4.450    0.174   14.356 206.871    -1.032      5.335
+      E1       bbr retransmissions 10  35.100   0.000 88.895    0.000  280.000 253.262   -28.492     98.692
+      E1       bbr          rtt_ms 10 204.897 212.566 33.999  136.528  250.248  16.593   180.576    229.219
+      E2     cubic    goodput_mbps 10   1.510   1.551  0.211    1.186    1.778  13.947     1.359      1.661
+      E2     cubic retransmissions 10  39.900  39.500  5.896   33.000   52.000  14.778    35.682     44.118
+      E2     cubic          rtt_ms 10  95.640  94.046 14.312   79.560  113.988  14.965    85.402    105.878
+      E0     cubic    goodput_mbps 10  15.096  15.400  1.902   11.491   17.727  12.596    13.736     16.456
+      E0     cubic retransmissions 10  19.000  16.000  8.472   12.000   40.000  44.590    12.939     25.061
+      E0     cubic          rtt_ms 10 188.898 196.751 48.937  121.758  292.202  25.907   153.891    223.906
+      E1     cubic    goodput_mbps 10  12.450  12.508  2.612    8.674   17.157  20.977    10.582     14.318
+      E1     cubic retransmissions 10  69.100  68.500 25.181   41.000  113.000  36.442    51.086     87.114
+      E1     cubic          rtt_ms 10 253.131 254.595 41.149  174.742  322.231  16.256   223.694    282.567
+      E0      reno    goodput_mbps 10  15.146  14.923  1.534   12.557   17.151  10.125    14.049     16.243
+      E0      reno retransmissions 10   3.900   4.000  0.316    3.000    4.000   8.108     3.674      4.126
+      E0      reno          rtt_ms 10 173.237 176.438 24.290  126.149  207.000  14.021   155.861    190.613
+      E3     cubic    goodput_mbps 10   7.357   7.399  0.989    5.940    9.060  13.447     6.649      8.065
+      E3     cubic retransmissions 10  29.700  29.500 10.056   13.000   42.000  33.858    22.506     36.894
+      E3     cubic          rtt_ms 10 189.027 188.243 33.304  138.138  242.254  17.619   165.203    212.852
+      E1      reno    goodput_mbps 10  12.959  13.272  2.400    9.634   16.876  18.522    11.242     14.676
+      E1      reno retransmissions 10  16.900   4.000 24.402    1.000   76.000 144.388    -0.556     34.356
+      E1      reno          rtt_ms 10 189.013 183.831 33.030  136.773  246.086  17.475   165.385    212.642
+
+=== Competencia ===
+algorithm                  metric  n    mean  median     sd  minimum  maximum  cv_pct  ci95_low  ci95_high
+      bbr            goodput_mbps 10   2.602   2.029  1.649    0.870    6.050  63.367     1.423      3.782
+      bbr competitor_goodput_mbps 10  10.075  10.156  0.714    9.018   11.221   7.088     9.565     10.586
+      bbr       competitor_rtt_ms 10 209.333 208.001 51.600  139.276  316.295  24.650   172.420    246.245
+      bbr          aggregate_mbps 10  12.678  12.335  2.023   10.024   16.306  15.959    11.231     14.125
+      bbr          main_share_pct 10  19.314  16.745  9.276    7.961   37.101  48.026    12.678     25.949
+      bbr                    jain 10   0.726   0.694  0.114    0.586    0.938  15.765     0.644      0.808
+     reno            goodput_mbps 10   6.589   6.320  1.187    5.293    8.709  18.015     5.740      7.438
+     reno competitor_goodput_mbps 10   8.454   8.599  1.674    6.024   11.066  19.806     7.256      9.651
+     reno       competitor_rtt_ms 10 175.961 184.331 26.923  131.183  206.906  15.300   156.701    195.220
+     reno          aggregate_mbps 10  15.043  14.703  1.450   12.979   17.448   9.639    14.005     16.080
+     reno          main_share_pct 10  44.037  40.555  8.203   35.896   55.759  18.627    38.169     49.905
+     reno                    jain 10   0.964   0.963  0.031    0.926    1.000   3.165     0.942      0.986
+    cubic            goodput_mbps 10   7.357   7.399  0.989    5.940    9.060  13.447     6.649      8.065
+    cubic competitor_goodput_mbps 10   7.454   7.443  0.848    6.051    9.130  11.370     6.848      8.061
+    cubic       competitor_rtt_ms 10 188.084 185.746 32.617  138.552  238.157  17.342   164.751    211.417
+    cubic          aggregate_mbps 10  14.812  14.538  1.698   12.693   18.191  11.464    13.597     16.026
+    cubic          main_share_pct 10  49.613  49.796  2.629   45.226   52.745   5.300    47.732     51.494
+    cubic                    jain 10   0.997   0.999  0.003    0.991    1.000   0.348     0.995      1.000
+=== Procesamiento finalizado correctamente ===
+
+=== Archivos procesados ===
+total 864K
+-rw-rw-r-- 1 natalia natalia 9,5K nov 27 19:49 competencia_E3.csv
+-rw-rw-r-- 1 natalia natalia 3,1K nov 27 19:49 estadisticas_competencia.csv
+-rw-rw-r-- 1 natalia natalia  15K nov 27 19:49 estadisticas_resumen.csv
+-rw-rw-r-- 1 natalia natalia  24K nov 27 19:49 metricas_por_ejecucion.csv
+-rw-rw-r-- 1 natalia natalia 369K nov 27 19:49 muestras_ss.csv
+-rw-rw-r-- 1 natalia natalia 436K nov 27 19:49 series_temporales.csv
+
+=== Gráficos generados ===
+total 1,8M
+-rw-rw-r-- 1 natalia natalia  46K nov 27 19:49 01_goodput.png
+-rw-rw-r-- 1 natalia natalia  44K nov 27 19:49 02_retransmisiones.png
+-rw-rw-r-- 1 natalia natalia  45K nov 27 19:49 03_rtt.png
+-rw-rw-r-- 1 natalia natalia  49K nov 27 19:49 04_variabilidad.png
+-rw-rw-r-- 1 natalia natalia 405K nov 27 19:49 05_cwnd_E0.png
+-rw-rw-r-- 1 natalia natalia 332K nov 27 19:49 05_cwnd_E1.png
+-rw-rw-r-- 1 natalia natalia 237K nov 27 19:49 05_cwnd_E2.png
+-rw-rw-r-- 1 natalia natalia 440K nov 27 19:49 05_cwnd_E3.png
+-rw-rw-r-- 1 natalia natalia  40K nov 27 19:49 06_competencia.png
+-rw-rw-r-- 1 natalia natalia  38K nov 27 19:49 07_equidad.png
+-rw-rw-r-- 1 natalia natalia 106K nov 27 19:49 08_goodput_rtt.png
+
+=== Validación del procesamiento finalizada ===
