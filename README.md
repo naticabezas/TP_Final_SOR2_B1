@@ -5,7 +5,9 @@
 **Universidad:** Universidad Nacional de General Sarmiento (UNGS)  
 **Asignatura:** Sistemas Operativos y Redes II  
 **Tema:** B1 — Control de congestión TCP  
-**Autora:** Natalia Cabezas  
+**Autora principal y desarrolladora:** Natalia Cabezas  
+**Coautor y director académico:** Benjamín Chuquimango  
+**Período académico:** Segundo cuatrimestre  
 **Año:** 2026
 
 ## 1. Descripción del proyecto
@@ -138,6 +140,19 @@ un manifiesto CSV.
 Los resultados originales se conservan separados de los resultados
 procesados. Los entornos virtuales de Python y los archivos comprimidos
 duplicados se excluyen mediante .gitignore.
+
+### Datos experimentales
+
+| Directorio | Contenido |
+|---|---|
+| `07_Resultados/Raw/` | 120 ejecuciones definitivas: 4 escenarios, 3 algoritmos y 10 repeticiones por combinación. |
+| `07_Resultados/Pilot/` | 12 pruebas piloto: una por combinación de escenario y algoritmo. |
+| `07_Resultados/Processed/` | Datos procesados y resúmenes estadísticos en CSV. |
+| `07_Resultados/Graficos/` | Gráficos generados mediante el procesamiento estadístico. |
+| `08_Capturas_Red/` | Capturas PCAP y registros complementarios de CUBIC en E0 y E2. |
+
+Las pruebas piloto y las dos ejecuciones complementarias de inspección TCP
+no forman parte de las 120 ejecuciones definitivas.
 
 ## 6. Reproducción del laboratorio
 
@@ -438,6 +453,26 @@ Los resultados muestran que un mayor goodput no implica necesariamente
 una menor latencia y que el comportamiento de los algoritmos depende
 de las condiciones experimentales.
 
+### Ventanas TCP e interpretación de los resultados
+
+En E0 y E1, Reno y CUBIC alcanzaron un goodput medio superior al de BBRv1.
+En E2, los tres algoritmos presentaron valores de goodput próximos entre sí.
+En E3, CUBIC frente a CUBIC obtuvo el mayor índice medio de equidad de Jain.
+
+En E0, BBRv1 presentó el menor RTT medio y no registró retransmisiones
+durante el período efectivo de medición, aunque su goodput fue reducido.
+La cantidad de retransmisiones debe interpretarse considerando también
+el volumen de datos transmitidos.
+
+En E2, Reno y CUBIC redujeron considerablemente su CWND respecto de E0.
+BBRv1 presentó una CWND media superior a la de ambos en E2, sin obtener
+una ventaja de goodput. La CWND debe interpretarse junto con la RWND,
+el RTT y las condiciones de transmisión.
+
+El rendimiento inferior al esperado de BBRv1 se limita a las condiciones
+estudiadas y no permite generalizar los resultados a otras implementaciones
+o versiones de BBR.
+
 ## 9. Inspección del protocolo TCP
 
 Se realizaron dos ejecuciones complementarias con CUBIC en los
@@ -494,6 +529,19 @@ los resultados se encuentran en el informe final.
   https://doi.org/10.17487/RFC9438
 - Cardwell et al. (2016) — BBR: Congestion-Based Congestion Control:
   https://doi.org/10.1145/3012426.3022184
+
+## 13. Autores y contexto académico
+
+- **Natalia Cabezas:** autora principal y desarrolladora.
+- **Benjamín Chuquimango:** coautor y director académico.
+- **Institución:** Universidad Nacional de General Sarmiento (UNGS), 2026.
+- **Contexto académico:** Trabajo Final de Sistemas Operativos y Redes 2,
+  segundo cuatrimestre de 2026.
+
+## 14. Estado y licencia
+
+- **Estado:** repositorio institucional privado, en revisión técnica y académica.
+- **Licencia:** pendiente de definición.
 
 ---
 
